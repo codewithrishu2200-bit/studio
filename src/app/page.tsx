@@ -2,6 +2,8 @@
 
 import { useState } from 'react';
 import { useRouter } from 'next/navigation';
+import Image from 'next/image';
+import Link from 'next/link';
 import { Book, Building2, User } from 'lucide-react';
 import Logo from '@/components/Logo';
 import { Button } from '@/components/ui/button';
@@ -16,6 +18,7 @@ import { Input } from '@/components/ui/input';
 import { Label } from '@/components/ui/label';
 import { Tabs, TabsContent, TabsList, TabsTrigger } from '@/components/ui/tabs';
 import { useToast } from '@/hooks/use-toast';
+import { PlaceHolderImages } from '@/lib/placeholder-images';
 
 function StudentSignUpForm({
   onLoginClick,
@@ -40,7 +43,7 @@ function StudentSignUpForm({
   };
 
   return (
-    <Card>
+    <Card className="border-0 shadow-none">
       <CardHeader>
         <CardTitle className="font-headline text-2xl">
           Create Student Account
@@ -114,6 +117,7 @@ export default function LoginPage() {
   const [adminEmail, setAdminEmail] = useState('');
   const [adminPassword, setAdminPassword] = useState('');
   const [isSigningUp, setIsSigningUp] = useState(false);
+  const heroImage = PlaceHolderImages.find(p => p.id === 'library-hero');
 
   const handleStudentLogin = (e: React.FormEvent) => {
     e.preventDefault();
@@ -143,118 +147,141 @@ export default function LoginPage() {
   };
 
   return (
-    <div className="flex min-h-screen flex-col items-center justify-center bg-background p-4">
-      <div className="absolute top-8 left-8">
-        <Logo />
+    <div className="w-full lg:grid lg:min-h-screen lg:grid-cols-2">
+      <div className="relative hidden bg-muted lg:block">
+        {heroImage && (
+          <Image
+            src={heroImage.imageUrl}
+            alt="A beautiful library"
+            layout="fill"
+            objectFit="cover"
+            className="opacity-90"
+            data-ai-hint={heroImage.imageHint}
+          />
+        )}
+        <div className="relative z-10 flex h-full flex-col justify-between bg-gradient-to-t from-black/80 via-black/30 to-transparent p-10">
+          <Logo />
+          <div className="text-white">
+            <h2 className="text-4xl font-bold font-headline">Unlock Worlds of Knowledge.</h2>
+            <p className="mt-4 text-lg max-w-prose">
+              Your gateway to countless books, easy management, and a seamless library experience.
+            </p>
+          </div>
+        </div>
       </div>
-      <main>
-        <Tabs defaultValue="student" className="w-[400px]">
-          <TabsList className="grid w-full grid-cols-2">
-            <TabsTrigger value="student">
-              <User className="mr-2" />
-              Student
-            </TabsTrigger>
-            <TabsTrigger value="admin">
-              <Building2 className="mr-2" />
-              Admin
-            </TabsTrigger>
-          </TabsList>
-          <TabsContent value="student">
-            {isSigningUp ? (
-              <StudentSignUpForm onLoginClick={() => setIsSigningUp(false)} />
-            ) : (
-              <Card>
+      <div className="flex items-center justify-center py-12 px-4 sm:px-6 lg:px-8">
+        <main className="w-full max-w-md space-y-6">
+           <div className="lg:hidden mb-8">
+            <Logo />
+           </div>
+          <Tabs defaultValue="student" className="w-full">
+            <TabsList className="grid w-full grid-cols-2">
+              <TabsTrigger value="student">
+                <User className="mr-2" />
+                Student
+              </TabsTrigger>
+              <TabsTrigger value="admin">
+                <Building2 className="mr-2" />
+                Admin
+              </TabsTrigger>
+            </TabsList>
+            <TabsContent value="student">
+              {isSigningUp ? (
+                <StudentSignUpForm onLoginClick={() => setIsSigningUp(false)} />
+              ) : (
+                <Card className="border-0 shadow-none">
+                  <CardHeader>
+                    <CardTitle className="font-headline text-2xl">
+                      Student Portal
+                    </CardTitle>
+                    <CardDescription>
+                      Access your issued books and manage your account.
+                    </CardDescription>
+                  </CardHeader>
+                  <CardContent>
+                    <form onSubmit={handleStudentLogin} className="space-y-4">
+                      <div className="space-y-2">
+                        <Label htmlFor="student-email">Email</Label>
+                        <Input
+                          id="student-email"
+                          type="email"
+                          placeholder="student@example.com"
+                          required
+                          value={studentEmail}
+                          onChange={(e) => setStudentEmail(e.target.value)}
+                        />
+                      </div>
+                      <div className="space-y-2">
+                        <Label htmlFor="student-password">Password</Label>
+                        <Input
+                          id="student-password"
+                          type="password"
+                          required
+                          value={studentPassword}
+                          onChange={(e) => setStudentPassword(e.target.value)}
+                        />
+                      </div>
+                      <Button type="submit" className="w-full">
+                        Login
+                      </Button>
+                      <Button
+                        variant="link"
+                        className="w-full"
+                        onClick={() => setIsSigningUp(true)}
+                      >
+                        Don&apos;t have an account? Sign Up
+                      </Button>
+                    </form>
+                  </CardContent>
+                </Card>
+              )}
+            </TabsContent>
+            <TabsContent value="admin">
+              <Card className="border-0 shadow-none">
                 <CardHeader>
                   <CardTitle className="font-headline text-2xl">
-                    Student Portal
+                    Librarian Portal
                   </CardTitle>
                   <CardDescription>
-                    Access your issued books and manage your account.
+                    Manage books, students, and requests.
                   </CardDescription>
                 </CardHeader>
                 <CardContent>
-                  <form onSubmit={handleStudentLogin} className="space-y-4">
+                  <form onSubmit={handleAdminLogin} className="space-y-4">
                     <div className="space-y-2">
-                      <Label htmlFor="student-email">Email</Label>
+                      <Label htmlFor="admin-email">Email</Label>
                       <Input
-                        id="student-email"
+                        id="admin-email"
                         type="email"
-                        placeholder="student@example.com"
+                        placeholder="admin@library.com"
                         required
-                        value={studentEmail}
-                        onChange={(e) => setStudentEmail(e.target.value)}
+                        value={adminEmail}
+                        onChange={(e) => setAdminEmail(e.target.value)}
                       />
                     </div>
                     <div className="space-y-2">
-                      <Label htmlFor="student-password">Password</Label>
+                      <Label htmlFor="admin-password">Password</Label>
                       <Input
-                        id="student-password"
+                        id="admin-password"
                         type="password"
                         required
-                        value={studentPassword}
-                        onChange={(e) => setStudentPassword(e.target.value)}
+                        value={adminPassword}
+                        onChange={(e) => setAdminPassword(e.target.value)}
                       />
                     </div>
                     <Button type="submit" className="w-full">
-                      Login
-                    </Button>
-                    <Button
-                      variant="link"
-                      className="w-full"
-                      onClick={() => setIsSigningUp(true)}
-                    >
-                      Don&apos;t have an account? Sign Up
+                      Login as Admin
                     </Button>
                   </form>
                 </CardContent>
               </Card>
-            )}
-          </TabsContent>
-          <TabsContent value="admin">
-            <Card>
-              <CardHeader>
-                <CardTitle className="font-headline text-2xl">
-                  Librarian Portal
-                </CardTitle>
-                <CardDescription>
-                  Manage books, students, and requests.
-                </CardDescription>
-              </CardHeader>
-              <CardContent>
-                <form onSubmit={handleAdminLogin} className="space-y-4">
-                  <div className="space-y-2">
-                    <Label htmlFor="admin-email">Email</Label>
-                    <Input
-                      id="admin-email"
-                      type="email"
-                      placeholder="admin@library.com"
-                      required
-                      value={adminEmail}
-                      onChange={(e) => setAdminEmail(e.target.value)}
-                    />
-                  </div>
-                  <div className="space-y-2">
-                    <Label htmlFor="admin-password">Password</Label>
-                    <Input
-                      id="admin-password"
-                      type="password"
-                      required
-                      value={adminPassword}
-                      onChange={(e) => setAdminPassword(e.target.value)}
-                    />
-                  </div>
-                  <Button type="submit" className="w-full">
-                    Login as Admin
-                  </Button>
-                </form>
-              </CardContent>
-            </Card>
-          </TabsContent>
-        </Tabs>
-      </main>
-      <footer className="absolute bottom-4 text-sm text-muted-foreground">
-        © {new Date().getFullYear()} Student Library. All Rights Reserved.
-      </footer>
+            </TabsContent>
+          </Tabs>
+           <footer className="text-center text-sm text-muted-foreground">
+            © {new Date().getFullYear()} Student Library. All Rights Reserved.
+          </footer>
+        </main>
+      </div>
     </div>
   );
 }
