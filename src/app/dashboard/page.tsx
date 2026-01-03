@@ -1,6 +1,7 @@
+'use client';
 import Image from 'next/image';
 import Link from 'next/link';
-import { books, issuedBooks } from '@/lib/data';
+import { books, issuedBooks, students } from '@/lib/data';
 import { formatDate } from '@/lib/utils';
 import {
   Card,
@@ -65,9 +66,13 @@ function IssuedBookCard({ record }: { record: (typeof issuedBooks)[0] }) {
 }
 
 export default function StudentDashboardPage() {
-  // Assuming a logged-in student with id 'S001'
-  const myIssuedBooks = issuedBooks.filter((b) => b.studentId === 'S001');
-  const recommendedBooks = books.filter(b => b.branch === 'Computer Science' && b.isAvailable);
+  // Assuming a logged-in student with id 'S001' to ensure profile consistency.
+  const loggedInStudentId = 'S001';
+  const loggedInStudent = students.find(s => s.id === loggedInStudentId);
+  const myIssuedBooks = issuedBooks.filter((b) => b.studentId === loggedInStudentId);
+  const recommendedBooks = loggedInStudent 
+    ? books.filter(b => b.branch === loggedInStudent.branch && b.isAvailable)
+    : [];
 
 
   return (

@@ -15,6 +15,7 @@ export type Student = {
   rollNumber: string;
   email: string;
   avatar: string;
+  branch: 'Computer Science' | 'Mechanical' | 'Electronics' | 'Civil' | 'General' | 'Electrical';
 };
 
 export type IssuedBook = {

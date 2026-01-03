@@ -2,9 +2,9 @@ import type { Book, Student, IssuedBook, BookRequest } from './definitions';
 import { addDays, subDays } from 'date-fns';
 
 export const students: Student[] = [
-  { id: 'S001', name: 'Adarsh', rollNumber: '25CSE420', email: 'adarsh1122@gmail.com', avatar: 'user-avatar-1' },
-  { id: 'S002', name: 'Jay', rollNumber: '25EC444', email: 'jay2233@gmail.com', avatar: 'user-avatar-2' },
-  { id: 'S003', name: 'Charlie Brown', rollNumber: 'EE303', email: 'charlie@example.com', avatar: 'user-avatar-3' },
+  { id: 'S001', name: 'Adarsh', rollNumber: '25CSE420', email: 'adarsh1122@gmail.com', avatar: 'user-avatar-1', branch: 'Computer Science' },
+  { id: 'S002', name: 'Jay', rollNumber: '25EC444', email: 'jay2233@gmail.com', avatar: 'user-avatar-2', branch: 'Electronics' },
+  { id: 'S003', name: 'Charlie Brown', rollNumber: 'EE303', email: 'charlie@example.com', avatar: 'user-avatar-3', branch: 'Electrical' },
 ];
 
 export const books: Book[] = [
