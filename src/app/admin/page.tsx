@@ -19,7 +19,7 @@ import { Check, X } from 'lucide-react';
 import { useToast } from '@/hooks/use-toast';
 import type { BookRequest } from '@/lib/definitions';
 
-function RequestCard({ request, onReject, onApprove }: { request: BookRequest, onReject: (requestId: string) => void, onApprove: (requestId: string) => void }) {
+function RequestCard({ request, onUpdateStatus }: { request: BookRequest, onUpdateStatus: (requestId: string, status: 'Approved' | 'Rejected') => void }) {
   const student = students.find((s) => s.id === request.studentId);
   const book = books.find((b) => b.id === request.bookId);
   const studentAvatar = PlaceHolderImages.find(p => p.id === student?.avatar);
@@ -28,7 +28,7 @@ function RequestCard({ request, onReject, onApprove }: { request: BookRequest, o
   if (!student || !book) return null;
 
   const handleReject = () => {
-    onReject(request.id);
+    onUpdateStatus(request.id, 'Rejected');
     toast({
       variant: 'destructive',
       title: 'Request Denied',
@@ -37,7 +37,7 @@ function RequestCard({ request, onReject, onApprove }: { request: BookRequest, o
   };
 
   const handleApprove = () => {
-    onApprove(request.id);
+    onUpdateStatus(request.id, 'Approved');
     toast({
       title: 'Request Approved',
       description: `"${book.title}" has been issued to ${student.name}. The student has been notified to pick up the book.`,
@@ -94,32 +94,34 @@ export default function AdminDashboardPage() {
   const [bookRequests, setBookRequests] = useState<BookRequest[]>([]);
 
   useEffect(() => {
-    // Combine initial mock requests with requests from localStorage
+    // On initial load, merge initial mock data into localStorage if it's not already there.
     const storedRequests: BookRequest[] = JSON.parse(localStorage.getItem('bookRequests') || '[]');
-    const allRequests = [...initialBookRequests, ...storedRequests];
-
-    // Remove duplicates, preferring stored requests
-    const uniqueRequests = allRequests.filter((request, index, self) =>
-        index === self.findIndex((r) => r.id === request.id)
-    );
     
-    setBookRequests(uniqueRequests.filter(r => r.status === 'Pending'));
+    // Create a map of stored requests for efficient lookup
+    const storedRequestsMap = new Map(storedRequests.map(req => [req.id, req]));
+
+    // Filter out initial requests that are already in localStorage
+    const newInitialRequests = initialBookRequests.filter(req => !storedRequestsMap.has(req.id));
+
+    if (newInitialRequests.length > 0) {
+      const allRequests = [...storedRequests, ...newInitialRequests];
+      localStorage.setItem('bookRequests', JSON.stringify(allRequests));
+      setBookRequests(allRequests.filter(r => r.status === 'Pending'));
+    } else {
+      setBookRequests(storedRequests.filter(r => r.status === 'Pending'));
+    }
   }, []);
 
-  const handleRequestUpdate = (requestId: string) => {
-    // Update local state
-    setBookRequests(currentRequests => currentRequests.filter(req => req.id !== requestId));
-
-    // Update localStorage
+  const handleRequestUpdate = (requestId: string, status: 'Approved' | 'Rejected') => {
+    // Update the request in localStorage
     const storedRequests: BookRequest[] = JSON.parse(localStorage.getItem('bookRequests') || '[]');
-    const updatedStoredRequests = storedRequests.map(req => req.id === requestId ? { ...req, status: 'Approved' } : req); // Or 'Rejected'
+    const updatedStoredRequests = storedRequests.map(req => 
+      req.id === requestId ? { ...req, status: status } : req
+    );
     localStorage.setItem('bookRequests', JSON.stringify(updatedStoredRequests));
-    
-    // Also update the initial mock data in memory for this session
-    const requestInMemory = initialBookRequests.find(req => req.id === requestId);
-    if (requestInMemory) {
-        requestInMemory.status = 'Approved';
-    }
+
+    // Update the local state to remove the processed request from the UI
+    setBookRequests(currentRequests => currentRequests.filter(req => req.id !== requestId));
   };
 
   return (
@@ -131,8 +133,7 @@ export default function AdminDashboardPage() {
             <RequestCard 
               key={request.id} 
               request={request} 
-              onReject={handleRequestUpdate} 
-              onApprove={handleRequestUpdate} 
+              onUpdateStatus={handleRequestUpdate}
             />
           ))}
         </div>
