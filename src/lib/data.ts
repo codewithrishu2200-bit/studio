@@ -58,7 +58,7 @@ export const books: Book[] = [
     description: 'Principles of digital signal processing and its applications.',
     coverImage: 'book-5'
   },
-    {
+  {
     id: 'B006',
     title: 'Operating System Concepts',
     author: 'Abraham Silberschatz',
@@ -68,6 +68,56 @@ export const books: Book[] = [
     description: 'The fundamental concepts of operating systems. A classic textbook.',
     coverImage: 'book-6'
   },
+  {
+    id: 'B007',
+    title: 'Introduction to Algorithms',
+    author: 'Thomas H. Cormen',
+    shelfNumber: 'A1-04',
+    isAvailable: true,
+    branch: 'Computer Science',
+    description: 'A comprehensive and rigorous introduction to modern algorithms.',
+    coverImage: 'book-7'
+  },
+  {
+    id: 'B008',
+    title: 'Shigley\'s Mechanical Engineering Design',
+    author: 'Richard Budynas',
+    shelfNumber: 'C3-11',
+    isAvailable: true,
+    branch: 'Mechanical',
+    description: 'The standard for mechanical engineering design education.',
+    coverImage: 'book-8'
+  },
+  {
+    id: 'B009',
+    title: 'Fundamentals of Electric Circuits',
+    author: 'Charles Alexander',
+    shelfNumber: 'E5-01',
+    isAvailable: true,
+    branch: 'Electrical',
+    description: 'A clear introduction to the fundamentals of electric circuits.',
+    coverImage: 'book-9'
+  },
+  {
+    id: 'B010',
+    title: 'Microelectronic Circuits',
+    author: 'Sedra & Smith',
+    shelfNumber: 'D4-16',
+    isAvailable: true,
+    branch: 'Electronics',
+    description: 'A classic text on microelectronic circuits, covering analysis and design.',
+    coverImage: 'book-10'
+  },
+  {
+    id: 'B011',
+    title: 'The C Programming Language',
+    author: 'Brian W. Kernighan',
+    shelfNumber: 'A1-05',
+    isAvailable: true,
+    branch: 'Computer Science',
+    description: 'The original and definitive book on the C programming language.',
+    coverImage: 'book-11'
+  }
 ];
 
 const now = new Date();

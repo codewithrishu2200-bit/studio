@@ -5,7 +5,7 @@ export type Book = {
   shelfNumber: string;
   isAvailable: boolean;
   description: string;
-  branch: 'Computer Science' | 'Mechanical' | 'Electronics' | 'Civil' | 'General';
+  branch: 'Computer Science' | 'Mechanical' | 'Electronics' | 'Civil' | 'General' | 'Electrical';
   coverImage: string;
 };
 

@@ -37,6 +37,36 @@
       "imageHint": "futuristic technology"
     },
     {
+      "id": "book-7",
+      "description": "Blue abstract cover",
+      "imageUrl": "https://images.unsplash.com/photo-1550353127-b0da3aeaa0ca?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxibHVlJTIwYWJzdHJhY3R8ZW58MHx8fHwxNzY3Mzg1OTc5fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "blue abstract"
+    },
+    {
+      "id": "book-8",
+      "description": "Mechanical gears",
+      "imageUrl": "https://images.unsplash.com/photo-1763952626662-419b004e1783?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8bWVjaGFuaWNhbCUyMGdlYXJzfGVufDB8fHx8MTc2NzQ1MzI3MXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "mechanical gears"
+    },
+    {
+      "id": "book-9",
+      "description": "Circuit board",
+      "imageUrl": "https://images.unsplash.com/photo-1631375937044-6dd5beac01d2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxjaXJjdWl0JTIwYm9hcmR8ZW58MHx8fHwxNzY3MzUzMzE5fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "circuit board"
+    },
+    {
+      "id": "book-10",
+      "description": "Microchip design",
+      "imageUrl": "https://images.unsplash.com/photo-1739054729971-c27157b0c580?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxtaWNyb2NoaXAlMjBkZXNpZ258ZW58MHx8fHwxNzY3NDUzMjcxfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "microchip design"
+    },
+    {
+      "id": "book-11",
+      "description": "Code on screen",
+      "imageUrl": "https://images.unsplash.com/photo-1593086784152-b060f8109e0c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8Y29kZSUyMHNjcmVlbnxlbnwwfHx8fDE3Njc0MzY2Mzd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "code screen"
+    },
+    {
       "id": "user-avatar-1",
       "description": "User avatar",
       "imageUrl": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxwZXJzb24lMjBwb3J0cmFpdHxlbnwwfHx8fDE3NjczOTYzMDF8MA&ixlib=rb-4.1.0&q=80&w=1080",
