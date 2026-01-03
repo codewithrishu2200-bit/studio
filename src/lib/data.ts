@@ -317,6 +317,406 @@ export const books: Book[] = [
     branch: 'Computer Science',
     description: 'Strategies for working with large, untested legacy code bases.',
     coverImage: 'book-31'
+  },
+  {
+    id: 'B032',
+    title: 'Thermodynamics: An Engineering Approach',
+    author: 'Yunus A. Cengel, Michael A. Boles',
+    shelfNumber: 'C1-01',
+    isAvailable: true,
+    branch: 'Mechanical',
+    description: 'A comprehensive book on thermodynamics for engineering students.',
+    coverImage: 'book-32'
+  },
+  {
+    id: 'B033',
+    title: 'Fluid Mechanics',
+    author: 'Frank M. White',
+    shelfNumber: 'C1-02',
+    isAvailable: true,
+    branch: 'Mechanical',
+    description: 'A complete guide to fluid mechanics, with numerous examples and problems.',
+    coverImage: 'book-33'
+  },
+  {
+    id: 'B034',
+    title: 'Materials Science and Engineering: An Introduction',
+    author: 'William D. Callister Jr.',
+    shelfNumber: 'C1-03',
+    isAvailable: true,
+    branch: 'Mechanical',
+    description: 'An introduction to the major concepts of materials science.',
+    coverImage: 'book-34'
+  },
+  {
+    id: 'B035',
+    title: 'Fundamentals of Heat and Mass Transfer',
+    author: 'Theodore L. Bergman',
+    shelfNumber: 'C2-01',
+    isAvailable: true,
+    branch: 'Mechanical',
+    description: 'A comprehensive book on heat and mass transfer.',
+    coverImage: 'book-35'
+  },
+  {
+    id: 'B036',
+    title: 'Mechanics of Materials',
+    author: 'R. C. Hibbeler',
+    shelfNumber: 'C2-02',
+    isAvailable: true,
+    branch: 'Mechanical',
+    description: 'A book on the mechanics of materials.',
+    coverImage: 'book-36'
+  },
+  {
+    id: 'B037',
+    title: 'Theory of Machines and Mechanisms',
+    author: 'John J. Uicker Jr.',
+    shelfNumber: 'C2-03',
+    isAvailable: false,
+    branch: 'Mechanical',
+    description: 'This book offers a comprehensive and illustrated survey of the theory of machines.',
+    coverImage: 'book-37'
+  },
+  {
+    id: 'B038',
+    title: 'Power Electronics: Circuits, Devices, and Applications',
+    author: 'Muhammad H. Rashid',
+    shelfNumber: 'E1-01',
+    isAvailable: true,
+    branch: 'Electrical',
+    description: 'A comprehensive book on power electronics for engineering students.',
+    coverImage: 'book-38'
+  },
+  {
+    id: 'B039',
+    title: 'Electric Machinery Fundamentals',
+    author: 'Stephen J. Chapman',
+    shelfNumber: 'E1-02',
+    isAvailable: true,
+    branch: 'Electrical',
+    description: 'A book on the fundamentals of electric machinery.',
+    coverImage: 'book-39'
+  },
+  {
+    id: 'B040',
+    title: 'Control Systems Engineering',
+    author: 'Norman S. Nise',
+    shelfNumber: 'E1-03',
+    isAvailable: false,
+    branch: 'Electrical',
+    description: 'An introduction to the theory and practice of control systems engineering.',
+    coverImage: 'book-40'
+  },
+  {
+    id: 'B041',
+    title: 'Principles of Electromagnetics',
+    author: 'Matthew N. O. Sadiku',
+    shelfNumber: 'E2-01',
+    isAvailable: true,
+    branch: 'Electrical',
+    description: 'A comprehensive book on the principles of electromagnetics.',
+    coverImage: 'book-41'
+  },
+  {
+    id: 'B042',
+    title: 'Linear Circuit Analysis',
+    author: 'Raymond A. DeCarlo, Pen-Min Lin',
+    shelfNumber: 'E2-02',
+    isAvailable: true,
+    branch: 'Electrical',
+    description: 'A book on linear circuit analysis.',
+    coverImage: 'book-42'
+  },
+  {
+    id: 'B043',
+    title: 'Electronic Devices and Circuit Theory',
+    author: 'Robert L. Boylestad, Louis Nashelsky',
+    shelfNumber: 'D1-01',
+    isAvailable: true,
+    branch: 'Electronics',
+    description: 'A comprehensive book on electronic devices and circuit theory.',
+    coverImage: 'book-43'
+  },
+  {
+    id: 'B044',
+    title: 'Communication Systems',
+    author: 'Simon Haykin',
+    shelfNumber: 'D1-02',
+    isAvailable: true,
+    branch: 'Electronics',
+    description: 'An introduction to the principles and applications of communication systems.',
+    coverImage: 'book-44'
+  },
+  {
+    id: 'B045',
+    title: 'Digital Design',
+    author: 'M. Morris Mano',
+    shelfNumber: 'D1-03',
+    isAvailable: true,
+    branch: 'Electronics',
+    description: 'A book on digital design.',
+    coverImage: 'book-45'
+  },
+  {
+    id: 'B046',
+    title: 'VLSI Design',
+    author: 'Debaprasad Das',
+    shelfNumber: 'D2-01',
+    isAvailable: true,
+    branch: 'Electronics',
+    description: 'A comprehensive book on VLSI design.',
+    coverImage: 'book-46'
+  },
+  {
+    id: 'B047',
+    title: 'Embedded Systems Design',
+    author: 'Steve Heath',
+    shelfNumber: 'D2-02',
+    isAvailable: true,
+    branch: 'Electronics',
+    description: 'A book on embedded systems design.',
+    coverImage: 'book-47'
+  },
+  {
+    id: 'B048',
+    title: 'Structural Analysis',
+    author: 'R. C. Hibbeler',
+    shelfNumber: 'F1-01',
+    isAvailable: true,
+    branch: 'Civil',
+    description: 'A book on structural analysis.',
+    coverImage: 'book-48'
+  },
+  {
+    id: 'B049',
+    title: 'Soil Mechanics and Foundations',
+    author: 'B.C. Punmia, Ashok Kumar Jain, Arun Kumar Jain',
+    shelfNumber: 'F1-02',
+    isAvailable: true,
+    branch: 'Civil',
+    description: 'A comprehensive book on soil mechanics and foundations.',
+    coverImage: 'book-49'
+  },
+  {
+    id: 'B050',
+    title: 'Fluid Mechanics and Hydraulic Machines',
+    author: 'R.K. Bansal',
+    shelfNumber: 'F1-03',
+    isAvailable: true,
+    branch: 'Civil',
+    description: 'A book on fluid mechanics and hydraulic machines.',
+    coverImage: 'book-50'
+  },
+  {
+    id: 'B051',
+    title: 'Design of Steel Structures',
+    author: 'S. K. Duggal',
+    shelfNumber: 'F2-01',
+    isAvailable: true,
+    branch: 'Civil',
+    description: 'A comprehensive book on the design of steel structures.',
+    coverImage: 'book-51'
+  },
+  {
+    id: 'B052',
+    title: 'Concrete Technology',
+    author: 'M. S. Shetty',
+    shelfNumber: 'F2-02',
+    isAvailable: true,
+    branch: 'Civil',
+    description: 'A book on concrete technology.',
+    coverImage: 'book-52'
+  },
+  {
+    id: 'B053',
+    title: 'A Brief History of Time',
+    author: 'Stephen Hawking',
+    shelfNumber: 'G1-01',
+    isAvailable: true,
+    branch: 'General',
+    description: 'A landmark volume in science writing by one of the great minds of our time.',
+    coverImage: 'book-53'
+  },
+  {
+    id: 'B054',
+    title: 'Sapiens: A Brief History of Humankind',
+    author: 'Yuval Noah Harari',
+    shelfNumber: 'G1-02',
+    isAvailable: true,
+    branch: 'General',
+    description: 'A critical, scientific look at the history of humankind.',
+    coverImage: 'book-54'
+  },
+  {
+    id: 'B055',
+    title: 'The Power of Habit',
+    author: 'Charles Duhigg',
+    shelfNumber: 'G1-03',
+    isAvailable: true,
+    branch: 'General',
+    description: 'An exploration of the science of habit formation in our lives, companies, and societies.',
+    coverImage: 'book-55'
+  },
+  {
+    id: 'B056',
+    title: 'Thinking, Fast and Slow',
+    author: 'Daniel Kahneman',
+    shelfNumber: 'G2-01',
+    isAvailable: true,
+    branch: 'General',
+    description: 'A groundbreaking tour of the mind and explains the two systems that drive the way we think.',
+    coverImage: 'book-56'
+  },
+  {
+    id: 'B057',
+    title: 'Cosmos',
+    author: 'Carl Sagan',
+    shelfNumber: 'G2-02',
+    isAvailable: true,
+    branch: 'General',
+    description: 'A companion to the landmark television series, it explores 15 billion years of cosmic evolution.',
+    coverImage: 'book-57'
+  },
+  {
+    id: 'B058',
+    title: 'The Intelligent Investor',
+    author: 'Benjamin Graham',
+    shelfNumber: 'G2-03',
+    isAvailable: true,
+    branch: 'General',
+    description: 'The classic text on value investing.',
+    coverImage: 'book-58'
+  },
+  {
+    id: 'B059',
+    title: 'The Lean Startup',
+    author: 'Eric Ries',
+    shelfNumber: 'G3-01',
+    isAvailable: true,
+    branch: 'General',
+    description: 'How Today\'s Entrepreneurs Use Continuous Innovation to Create Radically Successful Businesses.',
+    coverImage: 'book-59'
+  },
+  {
+    id: 'B060',
+    title: 'Zero to One: Notes on Startups, or How to Build the Future',
+    author: 'Peter Thiel',
+    shelfNumber: 'G3-02',
+    isAvailable: true,
+    branch: 'General',
+    description: 'An inside look at Peter Thiel\'s philosophy and strategy for making your startup a success.',
+    coverImage: 'book-60'
+  },
+  {
+    id: 'B061',
+    title: 'How to Win Friends and Influence People',
+    author: 'Dale Carnegie',
+    shelfNumber: 'G3-03',
+    isAvailable: true,
+    branch: 'General',
+    description: 'A classic book on self-help and personal development.',
+    coverImage: 'book-61'
+  },
+  {
+    id: 'B062',
+    title: 'The 7 Habits of Highly Effective People',
+    author: 'Stephen R. Covey',
+    shelfNumber: 'G4-01',
+    isAvailable: true,
+    branch: 'General',
+    description: 'A holistic, integrated, principle-centered approach for solving personal and professional problems.',
+    coverImage: 'book-62'
+  },
+  {
+    id: 'B063',
+    title: 'Freakonomics: A Rogue Economist Explores the Hidden Side of Everything',
+    author: 'Steven D. Levitt, Stephen J. Dubner',
+    shelfNumber: 'G4-02',
+    isAvailable: true,
+    branch: 'General',
+    description: 'A book that explores the hidden side of everything.',
+    coverImage: 'book-63'
+  },
+  {
+    id: 'B064',
+    title: 'Guns, Germs, and Steel: The Fates of Human Societies',
+    author: 'Jared Diamond',
+    shelfNumber: 'G4-03',
+    isAvailable: true,
+    branch: 'General',
+    description: 'A book that attempts to explain why Eurasian and North African civilizations have survived and conquered others.',
+    coverImage: 'book-64'
+  },
+  {
+    id: 'B065',
+    title: 'The Design of Everyday Things',
+    author: 'Don Norman',
+    shelfNumber: 'G5-01',
+    isAvailable: true,
+    branch: 'General',
+    description: 'A book about how design serves as the communication between object and user.',
+    coverImage: 'book-65'
+  },
+  {
+    id: 'B066',
+    title: 'The Man Who Knew Infinity',
+    author: 'Robert Kanigel',
+    shelfNumber: 'G5-02',
+    isAvailable: true,
+    branch: 'General',
+    description: 'A biography of the Indian mathematician Srinivasa Ramanujan.',
+    coverImage: 'book-66'
+  },
+  {
+    id: 'B067',
+    title: 'Surely You\'re Joking, Mr. Feynman!',
+    author: 'Richard P. Feynman',
+    shelfNumber: 'G5-03',
+    isAvailable: true,
+    branch: 'General',
+    description: 'A collection of reminiscences by the Nobel Prize-winning physicist Richard Feynman.',
+    coverImage: 'book-67'
+  },
+  {
+    id: 'B068',
+    title: 'The Double Helix: A Personal Account of the Discovery of the Structure of DNA',
+    author: 'James D. Watson',
+    shelfNumber: 'G6-01',
+    isAvailable: true,
+    branch: 'General',
+    description: 'An autobiographical account of the discovery of the double helix structure of DNA.',
+    coverImage: 'book-68'
+  },
+  {
+    id: 'B069',
+    title: 'Gödel, Escher, Bach: an Eternal Golden Braid',
+    author: 'Douglas Hofstadter',
+    shelfNumber: 'G6-02',
+    isAvailable: true,
+    branch: 'General',
+    description: 'A book that explores the common themes in the lives and works of logician Kurt Gödel, artist M. C. Escher, and composer Johann Sebastian Bach.',
+    coverImage: 'book-69'
+  },
+  {
+    id: 'B070',
+    title: 'The Art of Computer Programming',
+    author: 'Donald Knuth',
+    shelfNumber: 'A6-01',
+    isAvailable: true,
+    branch: 'Computer Science',
+    description: 'A comprehensive monography written by Donald Knuth that covers many kinds of programming algorithms and their analysis.',
+    coverImage: 'book-70'
+  },
+  {
+    id: 'B071',
+    title: 'Compilers: Principles, Techniques, and Tools',
+    author: 'Alfred V. Aho, Monica S. Lam, Ravi Sethi, and Jeffrey D. Ullman',
+    shelfNumber: 'A6-02',
+    isAvailable: true,
+    branch: 'Computer Science',
+    description: 'A classic textbook on compiler construction.',
+    coverImage: 'book-71'
   }
 ];
 

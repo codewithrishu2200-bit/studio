@@ -39,43 +39,43 @@
     {
       "id": "book-6",
       "description": "Futuristic technology cover",
-      "imageUrl": "https://images.unsplash.com/photo-1720962158937-7ea890052166?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxmdXR1cmlzdGljJTIwdGVjaG5vbG9neXxlbnwwfHx8fDE3Njc0MzA2MDN8MA&ixlib-rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1720962158937-7ea890052166?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxmdXR1cmlzdGljJTIwdGVjaG5vbG9neXxlbnwwfHx8fDE3Njc0MzA2MDN8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "futuristic technology"
     },
     {
       "id": "book-7",
       "description": "Blue abstract cover",
-      "imageUrl": "https://images.unsplash.com/photo-1550353127-b0da3aeaa0ca?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxibHVlJTIwYWJzdHJhY3R8ZW58MHx8fHwxNzY3Mzg1OTc5fDA&ixlib-rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1550353127-b0da3aeaa0ca?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxibHVlJTIwYWJzdHJhY3R8ZW58MHx8fHwxNzY3Mzg1OTc5fDA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "blue abstract"
     },
     {
       "id": "book-8",
       "description": "Mechanical gears",
-      "imageUrl": "https://images.unsplash.com/photo-1763952626662-419b004e1783?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8bWVjaGFuaWNhbCUyMGdlYXJzfGVufDB8fHx8MTc2NzQ1MzI3MXww&ixlib-rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1763952626662-419b004e1783?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8bWVjaGFuaWNhbCUyMGdlYXJzfGVufDB8fHx8MTc2NzQ1MzI3MXww&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "mechanical gears"
     },
     {
       "id": "book-9",
       "description": "Circuit board",
-      "imageUrl": "https://images.unsplash.com/photo-1631375937044-6dd5beac01d2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxjaXJjdWl0JTIwYm9hcmR8ZW58MHx8fHwxNzY3MzUzMzE5fDA&ixlib-rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1631375937044-6dd5beac01d2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxjaXJjdWl0JTIwYm9hcmR8ZW58MHx8fHwxNzY3MzUzMzE5fDA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "circuit board"
     },
     {
       "id": "book-10",
       "description": "Microchip design",
-      "imageUrl": "https://images.unsplash.com/photo-1739054729971-c27157b0c580?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxtaWNyb2NoaXAlMjBkZXNpZ258ZW58MHx8fHwxNzY3NDUzMjcxfDA&ixlib-rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1739054729971-c27157b0c580?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxtaWNyb2NoaXAlMjBkZXNpZ258ZW58MHx8fHwxNzY3NDUzMjcxfDA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "microchip design"
     },
     {
       "id": "book-11",
       "description": "Code on screen",
-      "imageUrl": "https://images.unsplash.com/photo-1593086784152-b060f8109e0c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8Y29kZSUyMHNjcmVlbnxlbnwwfHx8fDE3Njc0MzY2Mzd8MA&ixlib-rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1593086784152-b060f8109e0c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8Y29kZSUyMHNjcmVlbnxlbnwwfHx8fDE3Njc0MzY2Mzd8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "code screen"
     },
     {
       "id": "book-12",
       "description": "Abstract code",
-      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxhYnN0cmFjdCUyMGNvZGV8ZW58MHx8fHwxNzY5NjU0MzUxfDA&ixlib-rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxhYnN0cmFjdCUyMGNvZGV8ZW58MHx8fHwxNzY5NjU0MzUxfDA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "abstract code"
     },
     {
@@ -87,7 +87,7 @@
     {
       "id": "book-14",
       "description": "Craftsman tools",
-      "imageUrl": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxjcmFmdHNtYW4lMjB0b29sc3xlbnwwfHx8fDE3Njk2NTQzNTN8MA&ixlib-rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxjcmFmdHNtYW4lMjB0b29sc3xlbnwwfHx8fDE3Njk2NTQzNTN8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "craftsman tools"
     },
     {
@@ -191,6 +191,246 @@
       "description": "Legacy code",
       "imageUrl": "https://images.unsplash.com/photo-1515879218367-8466d910aaa4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxsZWdhY3klMjBjb2RlfGVufDB8fHx8MTc2OTY1NDM3MHww&ixlib-rb-4.1.0&q=80&w=1080",
       "imageHint": "legacy code"
+    },
+    {
+      "id": "book-32",
+      "description": "Abstract fire",
+      "imageUrl": "https://images.unsplash.com/photo-1533109721025-d1ae7ee7c1e1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxhYnN0cmFjdCUyMGZpcmV8ZW58MHx8fHwxNzcyNTg3OTU4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "abstract fire"
+    },
+    {
+      "id": "book-33",
+      "description": "Water splash",
+      "imageUrl": "https://images.unsplash.com/photo-1605371884635-c495c52432b9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHx3YXRlciUyMHNwbGFzaHxlbnwwfHx8fDE3NzI1ODc5NTl8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "water splash"
+    },
+    {
+      "id": "book-34",
+      "description": "Crystals macro",
+      "imageUrl": "https://images.unsplash.com/photo-1611094605466-8cce86b8b738?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxjcnlzdGFscyUyMG1hY3JvfGVufDB8fHx8MTc3MjU4Nzk2MHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "crystals macro"
+    },
+    {
+      "id": "book-35",
+      "description": "Hot and cold",
+      "imageUrl": "https://images.unsplash.com/photo-1549488344-cbb6c34cf08b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxob3QlMjBhbmQlMjBjb2xkfGVufDB8fHx8MTc3MjU4Nzk2MXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "hot cold"
+    },
+    {
+      "id": "book-36",
+      "description": "Bridge structure",
+      "imageUrl": "https://images.unsplash.com/photo-1529153542932-61141ea26a95?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxicmlkZ2UlMjBzdHJ1Y3R1cmV8ZW58MHx8fHwxNzcyNTg3OTYyfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "bridge structure"
+    },
+    {
+      "id": "book-37",
+      "description": "Clock gears",
+      "imageUrl": "https://images.unsplash.com/photo-1524222717473-730000096953?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxjbG9jayUyMGdlYXJzfGVufDB8fHx8MTc3MjU4Nzk2M3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "clock gears"
+    },
+    {
+      "id": "book-38",
+      "description": "Neon lights",
+      "imageUrl": "https://images.unsplash.com/photo-1534972195531-d756b9bfa9f2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxuZW9uJTIwbGlnaHRzfGVufDB8fHx8MTc3MjU4Nzk2NHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "neon lights"
+    },
+    {
+      "id": "book-39",
+      "description": "Electric motor",
+      "imageUrl": "https://images.unsplash.com/photo-1629194247214-16a760b86867?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxlbGVjdHJpYyUyMG1vdG9yfGVufDB8fHx8MTc3MjU4Nzk2NXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "electric motor"
+    },
+    {
+      "id": "book-40",
+      "description": "Control panel",
+      "imageUrl": "https://images.unsplash.com/photo-1567427018141-0584cfcbf1b8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxjb250cm9sJTIwcGFuZWx8ZW58MHx8fHwxNzcyNTg3OTY2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "control panel"
+    },
+    {
+      "id": "book-41",
+      "description": "Magnetism illustration",
+      "imageUrl": "https://images.unsplash.com/photo-1614917433898-92a019e6e872?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxtYWduZXRpc20lMjBpbGx1c3RyYXRpb258ZW58MHx8fHwxNzcyNTg3OTY3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "magnetism illustration"
+    },
+    {
+      "id": "book-42",
+      "description": "Colorful wires",
+      "imageUrl": "https://images.unsplash.com/photo-1543287799-923fe34a1799?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxjb2xvcmZ1bCUyMHdpcmVzfGVufDB8fHx8MTc3MjU4Nzk2OHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "colorful wires"
+    },
+    {
+      "id": "book-43",
+      "description": "Transistors macro",
+      "imageUrl": "https://images.unsplash.com/photo-1601066344937-251025531b78?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHx0cmFuc2lzdG9ycyUyMG1hY3JvfGVufDB8fHx8MTc3MjU4Nzk2OXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "transistors macro"
+    },
+    {
+      "id": "book-44",
+      "description": "Radio waves",
+      "imageUrl": "https://images.unsplash.com/photo-1590234732102-369c218d6824?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxyYWRpbyUyMHdhdmVzfGVufDB8fHx8MTc3MjU4Nzk3MHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "radio waves"
+    },
+    {
+      "id": "book-45",
+      "description": "Binary code",
+      "imageUrl": "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxiaW5hcnklMjBjb2RlfGVufDB8fHx8MTc3MjU4Nzk3MXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "binary code"
+    },
+    {
+      "id": "book-46",
+      "description": "Silicon wafer",
+      "imageUrl": "https://images.unsplash.com/photo-1614991663955-d4117b8f7936?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxzaWxpY29uJTIwd2FmZXJ8ZW58MHx8fHwxNzcyNTg3OTcyfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "silicon wafer"
+    },
+    {
+      "id": "book-47",
+      "description": "Raspberry Pi",
+      "imageUrl": "https://images.unsplash.com/photo-1593333339393-55d5b71942a6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxyYXNwYmVycnklMjBwaXxlbnwwfHx8fDE3NzI1ODc5NzN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "raspberry pi"
+    },
+    {
+      "id": "book-48",
+      "description": "Skyscraper frame",
+      "imageUrl": "https://images.unsplash.com/photo-1519994999272-a88b498a98a0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxza3lzY3JhcGVyJTIwZnJhbWV8ZW58MHx8fHwxNzcyNTg3OTc0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "skyscraper frame"
+    },
+    {
+      "id": "book-49",
+      "description": "Soil layers",
+      "imageUrl": "https://images.unsplash.com/photo-1550133730-695473e544be?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxzb2lsJTIwbGF5ZXJzfGVufDB8fHx8MTc3MjU4Nzk3NXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "soil layers"
+    },
+    {
+      "id": "book-50",
+      "description": "Dam turbine",
+      "imageUrl": "https://images.unsplash.com/photo-1623152028682-c5186b9f6973?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxkYW0lMjB0dXJiaW5lfGVufDB8fHx8MTc3MjU4Nzk3Nnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "dam turbine"
+    },
+    {
+      "id": "book-51",
+      "description": "Steel beams",
+      "imageUrl": "https://images.unsplash.com/photo-1581092916373-04a60f643918?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxzdGVlbCUyMGJlYW1zfGVufDB8fHx8MTc3MjU4Nzk3N3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "steel beams"
+    },
+    {
+      "id": "book-52",
+      "description": "Wet concrete",
+      "imageUrl": "https://images.unsplash.com/photo-1581092916373-04a60f643918?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxwZXJzb24lMjBtaXhpbmclMjBjb25jcmV0ZXxlbnwwfHx8fDE3NzI1ODc5Nzgw&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "wet concrete"
+    },
+    {
+      "id": "book-53",
+      "description": "Galaxy stars",
+      "imageUrl": "https://images.unsplash.com/photo-1534796636912-3b95b3ab5986?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxnYWxheHklMjBzdGFyc3xlbnwwfHx8fDE3NzI1ODc5Nzl8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "galaxy stars"
+    },
+    {
+      "id": "book-54",
+      "description": "Cave paintings",
+      "imageUrl": "https://images.unsplash.com/photo-1604198168237-7a87a0b58a13?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxjYXZlJTIwcGFpbnRpbmdzfGVufDB8fHx8MTc3MjU4Nzk4MHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "cave paintings"
+    },
+    {
+      "id": "book-55",
+      "description": "Domino effect",
+      "imageUrl": "https://images.unsplash.com/photo-1558981403-c5f9899a28bc?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxkb21pbm8lMjBlZmZlY3R8ZW58MHx8fHwxNzcyNTg3OTgxfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "domino effect"
+    },
+    {
+      "id": "book-56",
+      "description": "Brain gears",
+      "imageUrl": "https://images.unsplash.com/photo-1506126613408-eca07ce68773?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxicmFpbiUyMGdlYXJzfGVufDB8fHx8MTc3MjU4Nzk4Mnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "brain gears"
+    },
+    {
+      "id": "book-57",
+      "description": "Night sky",
+      "imageUrl": "https://images.unsplash.com/photo-1444703686981-a3abbc4d42e3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxuaWdodCUyMHNreXxlbnwwfHx8fDE3NzI1ODc5ODN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "night sky"
+    },
+    {
+      "id": "book-58",
+      "description": "Stock market",
+      "imageUrl": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxzdG9jayUyMG1hcmtldHxlbnwwfHx8fDE3NzI1ODc5ODR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "stock market"
+    },
+    {
+      "id": "book-59",
+      "description": "Light bulb",
+      "imageUrl": "https://images.unsplash.com/photo-1545899239-0d53603b5735?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxsaWdodCUyMGJ1bGJ8ZW58MHx8fHwxNzcyNTg3OTg1fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "light bulb"
+    },
+    {
+      "id": "book-60",
+      "description": "Rocket launch",
+      "imageUrl": "https://images.unsplash.com/photo-1454789548928-9efd52dc4031?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxyb2NrZXQlMjBsYXVuY2h8ZW58MHx8fHwxNzcyNTg3OTg2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "rocket launch"
+    },
+    {
+      "id": "book-61",
+      "description": "Shaking hands",
+      "imageUrl": "https://images.unsplash.com/photo-1560174038-da438a44061a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxzaGFraW5nJTIwaGFuZHN8ZW58MHx8fHwxNzcyNTg3OTg3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "shaking hands"
+    },
+    {
+      "id": "book-62",
+      "description": "Mountain peak",
+      "imageUrl": "https://images.unsplash.com/photo-1521791136064-7986c2920216?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxtb3VudGFpbiUyMHBlYWt8ZW58MHx8fHwxNzcyNTg3OTg4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "mountain peak"
+    },
+    {
+      "id": "book-63",
+      "description": "Magnifying glass",
+      "imageUrl": "https://images.unsplash.com/photo-1579621970795-87f9a8e0a78d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxtYWduaWZ5aW5nJTIwZ2xhc3N8ZW58MHx8fHwxNzcyNTg3OTg5fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "magnifying glass"
+    },
+    {
+      "id": "book-64",
+      "description": "Old map",
+      "imageUrl": "https://images.unsplash.com/photo-1543365825-7728e7539553?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxvbGQlMjBtYXB8ZW58MHx8fHwxNzcyNTg3OTkwfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "old map"
+    },
+    {
+      "id": "book-65",
+      "description": "Minimalist chair",
+      "imageUrl": "https://images.unsplash.com/photo-1567538096630-e0c55bd6374c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxtaW5pbWFsaXN0JTIwY2hhaXJ8ZW58MHx8fHwxNzcyNTg3OTkxfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "minimalist chair"
+    },
+    {
+      "id": "book-66",
+      "description": "Infinity symbol",
+      "imageUrl": "https://images.unsplash.com/photo-1590240450098-332940251786?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxpbmZpbml0eSUyMHN5bWJvbHxlbnwwfHx8fDE3NzI1ODc5OTJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "infinity symbol"
+    },
+    {
+      "id": "book-67",
+      "description": "Chalkboard equations",
+      "imageUrl": "https://images.unsplash.com/photo-1509228627152-72ae9ae6848d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxjaGFsa2JvYXJkJTIwZXF1YXRpb25zfGVufDB8fHx8MTc3MjU4Nzk5M3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "chalkboard equations"
+    },
+    {
+      "id": "book-68",
+      "description": "DNA strand",
+      "imageUrl": "https://images.unsplash.com/photo-1631561507746-24a9a4b86835?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxETkElMjBzdHJhbmR8ZW58MHx8fHwxNzcyNTg3OTk0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "dna strand"
+    },
+    {
+      "id": "book-69",
+      "description": "Impossible triangle",
+      "imageUrl": "https://images.unsplash.com/photo-1579546929518-9e396f3cc809?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxpbXBvc3NpYmxlJTIwdHJpYW5nbGV8ZW58MHx8fHwxNzcyNTg3OTk1fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "impossible triangle"
+    },
+    {
+      "id": "book-70",
+      "description": "Vintage computer",
+      "imageUrl": "https://images.unsplash.com/photo-1518770660439-4636190af475?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHx2aW50YWdlJTIwY29tcHV0ZXJ8ZW58MHx8fHwxNzcyNTg3OTk2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "vintage computer"
+    },
+    {
+      "id": "book-71",
+      "description": "Tuning fork",
+      "imageUrl": "https://images.unsplash.com/photo-1634954425027-64b39a353634?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHx0dW5pbmclMjBmb3JrfGVufDB8fHx8MTc3MjU4Nzk5N3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "tuning fork"
     },
     {
       "id": "user-avatar-1",
