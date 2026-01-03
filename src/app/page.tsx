@@ -127,12 +127,19 @@ export default function LoginPage() {
 
   const handleAdminLogin = (e: React.FormEvent) => {
     e.preventDefault();
-    // In a real app, you'd validate credentials here.
-    toast({
-      title: 'Admin Login Successful',
-      description: 'Redirecting to the admin panel...',
-    });
-    router.push('/admin');
+    if (adminEmail === 'abhishek1122@gmail.com' && adminPassword === 'abhishek') {
+      toast({
+        title: 'Admin Login Successful',
+        description: 'Redirecting to the admin panel...',
+      });
+      router.push('/admin');
+    } else {
+      toast({
+        variant: 'destructive',
+        title: 'Invalid Credentials',
+        description: 'Please check your email and password.',
+      });
+    }
   };
 
   return (
