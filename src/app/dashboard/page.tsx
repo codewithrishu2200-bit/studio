@@ -93,7 +93,13 @@ export default function StudentDashboardPage() {
   return (
     <div className="grid gap-8 lg:grid-cols-3">
       <div className="lg:col-span-2">
-        <h1 className="mb-6 text-3xl font-bold font-headline">My Issued Books</h1>
+        <h1 className="text-3xl font-bold font-headline">
+            Welcome, {loggedInStudent?.name.split(' ')[0] || 'Student'}!
+        </h1>
+        <p className="text-muted-foreground mt-1 mb-8">
+            &ldquo;A reader lives a thousand lives before he dies . . . The man who never reads lives only one.&rdquo;
+        </p>
+        <h2 className="mb-6 text-2xl font-bold font-headline">My Issued Books</h2>
         {myIssuedBooks.length > 0 ? (
           <div className="grid gap-6 md:grid-cols-2">
             {myIssuedBooks.map((record) => (
@@ -101,7 +107,19 @@ export default function StudentDashboardPage() {
             ))}
           </div>
         ) : (
-          <p>You have no books issued.</p>
+          <Card>
+            <CardContent className="pt-6">
+                <p className="text-muted-foreground text-center">You have no books issued currently. Why not browse the library?</p>
+                <div className="text-center mt-4">
+                    <Button asChild>
+                        <Link href="/dashboard/books">
+                            <Book className="mr-2"/>
+                            Browse Books
+                        </Link>
+                    </Button>
+                </div>
+            </CardContent>
+          </Card>
         )}
       </div>
       <div>
