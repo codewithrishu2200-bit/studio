@@ -39,43 +39,43 @@
     {
       "id": "book-6",
       "description": "Futuristic technology cover",
-      "imageUrl": "https://images.unsplash.com/photo-1720962158937-7ea890052166?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxmdXR1cmlzdGljJTIwdGVjaG5vbG9neXxlbnwwfHx8fDE3Njc0MzA2MDN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1720962158937-7ea890052166?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxmdXR1cmlzdGljJTIwdGVjaG5vbG9neXxlbnwwfHx8fDE3Njc0MzA2MDN8MA&ixlib-rb-4.1.0&q=80&w=1080",
       "imageHint": "futuristic technology"
     },
     {
       "id": "book-7",
       "description": "Blue abstract cover",
-      "imageUrl": "https://images.unsplash.com/photo-1550353127-b0da3aeaa0ca?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxibHVlJTIwYWJzdHJhY3R8ZW58MHx8fHwxNzY3Mzg1OTc5fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1550353127-b0da3aeaa0ca?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxibHVlJTIwYWJzdHJhY3R8ZW58MHx8fHwxNzY3Mzg1OTc5fDA&ixlib-rb-4.1.0&q=80&w=1080",
       "imageHint": "blue abstract"
     },
     {
       "id": "book-8",
       "description": "Mechanical gears",
-      "imageUrl": "https://images.unsplash.com/photo-1763952626662-419b004e1783?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8bWVjaGFuaWNhbCUyMGdlYXJzfGVufDB8fHx8MTc2NzQ1MzI3MXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1763952626662-419b004e1783?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8bWVjaGFuaWNhbCUyMGdlYXJzfGVufDB8fHx8MTc2NzQ1MzI3MXww&ixlib-rb-4.1.0&q=80&w=1080",
       "imageHint": "mechanical gears"
     },
     {
       "id": "book-9",
       "description": "Circuit board",
-      "imageUrl": "https://images.unsplash.com/photo-1631375937044-6dd5beac01d2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxjaXJjdWl0JTIwYm9hcmR8ZW58MHx8fHwxNzY3MzUzMzE5fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1631375937044-6dd5beac01d2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxjaXJjdWl0JTIwYm9hcmR8ZW58MHx8fHwxNzY3MzUzMzE5fDA&ixlib-rb-4.1.0&q=80&w=1080",
       "imageHint": "circuit board"
     },
     {
       "id": "book-10",
       "description": "Microchip design",
-      "imageUrl": "https://images.unsplash.com/photo-1739054729971-c27157b0c580?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxtaWNyb2NoaXAlMjBkZXNpZ258ZW58MHx8fHwxNzY3NDUzMjcxfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1739054729971-c27157b0c580?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxtaWNyb2NoaXAlMjBkZXNpZ258ZW58MHx8fHwxNzY3NDUzMjcxfDA&ixlib-rb-4.1.0&q=80&w=1080",
       "imageHint": "microchip design"
     },
     {
       "id": "book-11",
       "description": "Code on screen",
-      "imageUrl": "https://images.unsplash.com/photo-1593086784152-b060f8109e0c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8Y29kZSUyMHNjcmVlbnxlbnwwfHx8fDE3Njc0MzY2Mzd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1593086784152-b060f8109e0c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8Y29kZSUyMHNjcmVlbnxlbnwwfHx8fDE3Njc0MzY2Mzd8MA&ixlib-rb-4.1.0&q=80&w=1080",
       "imageHint": "code screen"
     },
     {
       "id": "book-12",
       "description": "Abstract code",
-      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxhYnN0cmFjdCUyMGNvZGV8ZW58MHx8fHwxNzY5NjU0MzUxfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxhYnN0cmFjdCUyMGNvZGV8ZW58MHx8fHwxNzY5NjU0MzUxfDA&ixlib-rb-4.1.0&q=80&w=1080",
       "imageHint": "abstract code"
     },
     {
@@ -87,19 +87,19 @@
     {
       "id": "book-14",
       "description": "Craftsman tools",
-      "imageUrl": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxjcmFmdHNtYW4lMjB0b29sc3xlbnwwfHx8fDE3Njk2NTQzNTN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxjcmFmdHNtYW4lMjB0b29sc3xlbnwwfHx8fDE3Njk2NTQzNTN8MA&ixlib-rb-4.1.0&q=80&w=1080",
       "imageHint": "craftsman tools"
     },
     {
       "id": "book-15",
       "description": "Computer circuit",
-      "imageUrl": "https://images.unsplash.com/photo-1593642702821-c8da6771f0c6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxjb21wdXRlciUyMGNpcmN1aXR8ZW58MHx8fHwxNzY5NjU0MzU0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1593642702821-c8da6771f0c6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxjb21wdXRlciUyMGNpcmN1aXR8ZW58MHx8fHwxNzY5NjU0MzU0fDA&ixlib-rb-4.1.0&q=80&w=1080",
       "imageHint": "computer circuit"
     },
     {
       "id": "book-16",
       "description": "Code structure",
-      "imageUrl": "https://images.unsplash.com/photo-1517694712202-1428bc3835b9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxjb2RlJTIwc3RydWN0dXJlfGVufDB8fHx8MTc2OTY1NDM1NXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1517694712202-1428bc3835b9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxjb2RlJTIwc3RydWN0dXJlfGVufDB8fHx8MTc2OTY1NDM1NXww&ixlib-rb-4.1.0&q=80&w=1080",
       "imageHint": "code structure"
     },
     {
@@ -194,21 +194,21 @@
     },
     {
       "id": "user-avatar-1",
-      "description": "User avatar",
-      "imageUrl": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxwZXJzb24lMjBwb3J0cmFpdHxlbnwwfHx8fDE3NjczOTYzMDF8MA&ixlib-rb-4.1.0&q=80&w=1080",
-      "imageHint": "person portrait"
+      "description": "Mickey Mouse avatar",
+      "imageUrl": "https://images.unsplash.com/photo-1760869610526-74ecf842f5ab?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8Y2FydG9vbiUyMG1vdXNlfGVufDB8fHx8MTc2NzQ2MzQ3Nnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "cartoon mouse"
     },
     {
       "id": "user-avatar-2",
-      "description": "User avatar",
-      "imageUrl": "https://images.unsplash.com/photo-1544005313-94ddf0286df2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxwZXJzb24lMjBwb3J0cmFpdHxlbnwwfHx8fDE3NjczOTYzMDF8MA&ixlib-rb-4.1.0&q=80&w=1080",
-      "imageHint": "person portrait"
+      "description": "Spongebob avatar",
+      "imageUrl": "https://images.unsplash.com/photo-1698435259412-7af9c7ba1361?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxjYXJ0b29uJTIwc3BvbmdlfGVufDB8fHx8MTc2NzQ2MzQ3Nnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "cartoon sponge"
     },
     {
       "id": "user-avatar-3",
-      "description": "User avatar",
-      "imageUrl": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxwZXJzb24lMjBwb3J0cmFpdHxlbnwwfHx8fDE3NjczOTYzMDF8MA&ixlib-rb-4.1.0&q=80&w=1080",
-      "imageHint": "person portrait"
+      "description": "Homer Simpson avatar",
+      "imageUrl": "https://images.unsplash.com/photo-1593085512500-5d55148d6f0d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxjYXJ0b29uJTIwY2hhcmFjdGVyfGVufDB8fHx8MTc2NzQyMzY0M3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "cartoon character"
     }
   ]
 }
