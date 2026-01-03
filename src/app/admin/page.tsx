@@ -19,7 +19,7 @@ import { Check, X } from 'lucide-react';
 import { useToast } from '@/hooks/use-toast';
 import type { BookRequest } from '@/lib/definitions';
 
-function RequestCard({ request, onReject }: { request: BookRequest, onReject: (requestId: string) => void }) {
+function RequestCard({ request, onReject, onApprove }: { request: BookRequest, onReject: (requestId: string) => void, onApprove: (requestId: string) => void }) {
   const student = students.find((s) => s.id === request.studentId);
   const book = books.find((b) => b.id === request.bookId);
   const studentAvatar = PlaceHolderImages.find(p => p.id === student?.avatar);
@@ -33,6 +33,14 @@ function RequestCard({ request, onReject }: { request: BookRequest, onReject: (r
       variant: 'destructive',
       title: 'Request Denied',
       description: `Access for "${book.title}" has been denied for ${student.name}. The student has been notified.`,
+    });
+  };
+
+  const handleApprove = () => {
+    onApprove(request.id);
+    toast({
+      title: 'Request Approved',
+      description: `"${book.title}" has been issued to ${student.name}. The student has been notified to pick up the book.`,
     });
   };
 
@@ -76,7 +84,7 @@ function RequestCard({ request, onReject }: { request: BookRequest, onReject: (r
       </CardContent>
       <CardFooter className="flex justify-end gap-2">
         <Button variant="outline" size="sm" onClick={handleReject}><X className="mr-1" /> Reject</Button>
-        <Button size="sm" disabled={!book.isAvailable}><Check className="mr-1" /> Approve & Issue</Button>
+        <Button size="sm" disabled={!book.isAvailable} onClick={handleApprove}><Check className="mr-1" /> Approve & Issue</Button>
       </CardFooter>
     </Card>
   );
@@ -85,7 +93,7 @@ function RequestCard({ request, onReject }: { request: BookRequest, onReject: (r
 export default function AdminDashboardPage() {
   const [bookRequests, setBookRequests] = useState(initialBookRequests.filter(r => r.status === 'Pending'));
 
-  const handleRejectRequest = (requestId: string) => {
+  const handleRequestUpdate = (requestId: string) => {
     setBookRequests(currentRequests => currentRequests.filter(req => req.id !== requestId));
   };
 
@@ -95,7 +103,12 @@ export default function AdminDashboardPage() {
       {bookRequests.length > 0 ? (
         <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
           {bookRequests.map((request) => (
-            <RequestCard key={request.id} request={request} onReject={handleRejectRequest} />
+            <RequestCard 
+              key={request.id} 
+              request={request} 
+              onReject={handleRequestUpdate} 
+              onApprove={handleRequestUpdate} 
+            />
           ))}
         </div>
       ) : (
