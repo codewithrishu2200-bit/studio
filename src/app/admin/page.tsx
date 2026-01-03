@@ -1,5 +1,8 @@
+'use client';
+
+import { useState } from 'react';
 import Image from 'next/image';
-import { bookRequests, books, students } from '@/lib/data';
+import { bookRequests as initialBookRequests, books, students } from '@/lib/data';
 import { Avatar, AvatarFallback, AvatarImage } from '@/components/ui/avatar';
 import { Button } from '@/components/ui/button';
 import {
@@ -13,13 +16,25 @@ import { Badge } from '@/components/ui/badge';
 import { PlaceHolderImages } from '@/lib/placeholder-images';
 import { formatDate } from '@/lib/utils';
 import { Check, X } from 'lucide-react';
+import { useToast } from '@/hooks/use-toast';
+import type { BookRequest } from '@/lib/definitions';
 
-function RequestCard({ request }: { request: (typeof bookRequests)[0] }) {
+function RequestCard({ request, onReject }: { request: BookRequest, onReject: (requestId: string) => void }) {
   const student = students.find((s) => s.id === request.studentId);
   const book = books.find((b) => b.id === request.bookId);
   const studentAvatar = PlaceHolderImages.find(p => p.id === student?.avatar);
+  const { toast } = useToast();
 
   if (!student || !book) return null;
+
+  const handleReject = () => {
+    onReject(request.id);
+    toast({
+      variant: 'destructive',
+      title: 'Request Denied',
+      description: `Access for "${book.title}" has been denied for ${student.name}. The student has been notified.`,
+    });
+  };
 
   return (
     <Card>
@@ -60,7 +75,7 @@ function RequestCard({ request }: { request: (typeof bookRequests)[0] }) {
         </div>
       </CardContent>
       <CardFooter className="flex justify-end gap-2">
-        <Button variant="outline" size="sm"><X className="mr-1" /> Reject</Button>
+        <Button variant="outline" size="sm" onClick={handleReject}><X className="mr-1" /> Reject</Button>
         <Button size="sm" disabled={!book.isAvailable}><Check className="mr-1" /> Approve & Issue</Button>
       </CardFooter>
     </Card>
@@ -68,14 +83,28 @@ function RequestCard({ request }: { request: (typeof bookRequests)[0] }) {
 }
 
 export default function AdminDashboardPage() {
+  const [bookRequests, setBookRequests] = useState(initialBookRequests.filter(r => r.status === 'Pending'));
+
+  const handleRejectRequest = (requestId: string) => {
+    setBookRequests(currentRequests => currentRequests.filter(req => req.id !== requestId));
+  };
+
   return (
     <div className="container mx-auto">
       <h1 className="mb-6 text-3xl font-bold font-headline">Student Requests</h1>
-      <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
-        {bookRequests.filter(r => r.status === 'Pending').map((request) => (
-          <RequestCard key={request.id} request={request} />
-        ))}
-      </div>
+      {bookRequests.length > 0 ? (
+        <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
+          {bookRequests.map((request) => (
+            <RequestCard key={request.id} request={request} onReject={handleRejectRequest} />
+          ))}
+        </div>
+      ) : (
+        <Card>
+            <CardContent className="pt-6">
+                <p className="text-muted-foreground text-center">There are no pending student requests.</p>
+            </CardContent>
+        </Card>
+      )}
     </div>
   );
 }
