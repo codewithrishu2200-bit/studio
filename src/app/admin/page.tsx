@@ -1,8 +1,8 @@
 'use client';
 
-import { useState } from 'react';
+import { useState, useEffect } from 'react';
 import Image from 'next/image';
-import { bookRequests as initialBookRequests, books, students } from '@/lib/data';
+import { initialBookRequests, books, students } from '@/lib/data';
 import { Avatar, AvatarFallback, AvatarImage } from '@/components/ui/avatar';
 import { Button } from '@/components/ui/button';
 import {
@@ -56,7 +56,7 @@ function RequestCard({ request, onReject, onApprove }: { request: BookRequest, o
             {student.name}
           </CardTitle>
           <p className="text-sm text-muted-foreground">
-            {student.rollNumber} • Requested on {formatDate(request.requestDate)}
+            {student.rollNumber} • Requested on {formatDate(new Date(request.requestDate))}
           </p>
         </div>
         <Badge variant={book.isAvailable ? 'secondary' : 'destructive'}>
@@ -91,10 +91,35 @@ function RequestCard({ request, onReject, onApprove }: { request: BookRequest, o
 }
 
 export default function AdminDashboardPage() {
-  const [bookRequests, setBookRequests] = useState(initialBookRequests.filter(r => r.status === 'Pending'));
+  const [bookRequests, setBookRequests] = useState<BookRequest[]>([]);
+
+  useEffect(() => {
+    // Combine initial mock requests with requests from localStorage
+    const storedRequests: BookRequest[] = JSON.parse(localStorage.getItem('bookRequests') || '[]');
+    const allRequests = [...initialBookRequests, ...storedRequests];
+
+    // Remove duplicates, preferring stored requests
+    const uniqueRequests = allRequests.filter((request, index, self) =>
+        index === self.findIndex((r) => r.id === request.id)
+    );
+    
+    setBookRequests(uniqueRequests.filter(r => r.status === 'Pending'));
+  }, []);
 
   const handleRequestUpdate = (requestId: string) => {
+    // Update local state
     setBookRequests(currentRequests => currentRequests.filter(req => req.id !== requestId));
+
+    // Update localStorage
+    const storedRequests: BookRequest[] = JSON.parse(localStorage.getItem('bookRequests') || '[]');
+    const updatedStoredRequests = storedRequests.map(req => req.id === requestId ? { ...req, status: 'Approved' } : req); // Or 'Rejected'
+    localStorage.setItem('bookRequests', JSON.stringify(updatedStoredRequests));
+    
+    // Also update the initial mock data in memory for this session
+    const requestInMemory = initialBookRequests.find(req => req.id === requestId);
+    if (requestInMemory) {
+        requestInMemory.status = 'Approved';
+    }
   };
 
   return (

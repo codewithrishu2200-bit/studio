@@ -30,6 +30,6 @@ export type BookRequest = {
   id: string;
   bookId: string;
   studentId: string;
-  requestDate: Date;
+  requestDate: string; // Changed to string to be localStorage compatible
   status: 'Pending' | 'Approved' | 'Rejected';
 };

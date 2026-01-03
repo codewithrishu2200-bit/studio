@@ -328,7 +328,7 @@ export const issuedBooks: IssuedBook[] = [
   { id: 'I003', bookId: 'B006', studentId: 'S002', issueDate: subDays(now, 5), dueDate: addDays(now, 23) },
 ];
 
-export const bookRequests: BookRequest[] = [
-  { id: 'R001', bookId: 'B003', studentId: 'S002', requestDate: subDays(now, 1), status: 'Pending' },
-  { id: 'R002', bookId: 'B004', studentId: 'S003', requestDate: subDays(now, 2), status: 'Pending' },
+export const initialBookRequests: BookRequest[] = [
+  { id: 'R001', bookId: 'B003', studentId: 'S002', requestDate: subDays(now, 1).toISOString(), status: 'Pending' },
+  { id: 'R002', bookId: 'B004', studentId: 'S003', requestDate: subDays(now, 2).toISOString(), status: 'Pending' },
 ];

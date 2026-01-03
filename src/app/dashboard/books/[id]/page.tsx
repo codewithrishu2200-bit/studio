@@ -7,10 +7,11 @@ import { PlaceHolderImages } from '@/lib/placeholder-images';
 import { Badge } from '@/components/ui/badge';
 import { Button } from '@/components/ui/button';
 import { Separator } from '@/components/ui/separator';
-import { ArrowLeft, Bookmark, Layers, UserCircle } from 'lucide-react';
+import { ArrowLeft, Bookmark, Layers } from 'lucide-react';
 import Link from 'next/link';
 import { useToast } from '@/hooks/use-toast';
 import { use } from 'react';
+import type { BookRequest } from '@/lib/definitions';
 
 export default function BookDetailPage({ params: paramsPromise }: { params: Promise<{ id: string }> }) {
   const { toast } = useToast();
@@ -24,6 +25,43 @@ export default function BookDetailPage({ params: paramsPromise }: { params: Prom
   const coverImage = PlaceHolderImages.find(p => p.id === book.coverImage);
 
   const handleRequest = () => {
+    const studentId = localStorage.getItem('loggedInStudentId');
+    if (!studentId) {
+      toast({
+        variant: 'destructive',
+        title: 'Not Logged In',
+        description: 'You must be logged in to request a book.',
+      });
+      return;
+    }
+    
+    const newRequest: BookRequest = {
+      id: `R${Date.now()}`,
+      bookId: book.id,
+      studentId: studentId,
+      requestDate: new Date().toISOString(),
+      status: 'Pending',
+    };
+
+    const existingRequests: BookRequest[] = JSON.parse(localStorage.getItem('bookRequests') || '[]');
+    
+    // Check if a pending request for this book by this student already exists
+    const hasPendingRequest = existingRequests.some(
+      req => req.bookId === book.id && req.studentId === studentId && req.status === 'Pending'
+    );
+
+    if (hasPendingRequest) {
+      toast({
+        variant: 'default',
+        title: 'Request Already Sent',
+        description: `You have already requested "${book.title}". Please wait for librarian approval.`,
+      });
+      return;
+    }
+    
+    const updatedRequests = [...existingRequests, newRequest];
+    localStorage.setItem('bookRequests', JSON.stringify(updatedRequests));
+
     toast({
       title: 'Request Sent!',
       description: `Your request for "${book.title}" has been sent to the librarian.`,
