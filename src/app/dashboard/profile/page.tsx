@@ -10,18 +10,27 @@ import type { Student } from '@/lib/definitions';
 
 export default function ProfilePage() {
   const [student, setStudent] = useState<Student | null>(null);
+  const [isLoading, setIsLoading] = useState(true);
 
   useEffect(() => {
     const loggedInStudentId = localStorage.getItem('loggedInStudentId');
-    const foundStudent = students.find((s) => s.id === loggedInStudentId) || null;
-    setStudent(foundStudent);
+    if (loggedInStudentId) {
+      const foundStudent = students.find((s) => s.id === loggedInStudentId) || null;
+      setStudent(foundStudent);
+    }
+    setIsLoading(false);
   }, []);
 
   const studentAvatar = PlaceHolderImages.find(p => p.id === student?.avatar);
 
-  if (!student) {
+  if (isLoading) {
     return <div>Loading profile...</div>;
   }
+  
+  if (!student) {
+    return <div>Could not find student profile. Please try logging in again.</div>;
+  }
+
 
   return (
     <div>
