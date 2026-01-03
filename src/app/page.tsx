@@ -17,6 +17,95 @@ import { Label } from '@/components/ui/label';
 import { Tabs, TabsContent, TabsList, TabsTrigger } from '@/components/ui/tabs';
 import { useToast } from '@/hooks/use-toast';
 
+function StudentSignUpForm({
+  onLoginClick,
+}: {
+  onLoginClick: () => void;
+}) {
+  const router = useRouter();
+  const { toast } = useToast();
+  const [name, setName] = useState('');
+  const [rollNumber, setRollNumber] = useState('');
+  const [email, setEmail] = useState('');
+  const [password, setPassword] = useState('');
+
+  const handleSignUp = (e: React.FormEvent) => {
+    e.preventDefault();
+    // In a real app, you'd create a new user here.
+    toast({
+      title: 'Sign Up Successful',
+      description: 'Redirecting to your dashboard...',
+    });
+    router.push('/dashboard');
+  };
+
+  return (
+    <Card>
+      <CardHeader>
+        <CardTitle className="font-headline text-2xl">
+          Create Student Account
+        </CardTitle>
+        <CardDescription>
+          Enter your details to get started.
+        </CardDescription>
+      </CardHeader>
+      <CardContent>
+        <form onSubmit={handleSignUp} className="space-y-4">
+          <div className="space-y-2">
+            <Label htmlFor="signup-name">Full Name</Label>
+            <Input
+              id="signup-name"
+              type="text"
+              placeholder="John Doe"
+              required
+              value={name}
+              onChange={(e) => setName(e.target.value)}
+            />
+          </div>
+          <div className="space-y-2">
+            <Label htmlFor="signup-roll">Roll Number</Label>
+            <Input
+              id="signup-roll"
+              type="text"
+              placeholder="CS101"
+              required
+              value={rollNumber}
+              onChange={(e) => setRollNumber(e.target.value)}
+            />
+          </div>
+          <div className="space-y-2">
+            <Label htmlFor="signup-email">Email</Label>
+            <Input
+              id="signup-email"
+              type="email"
+              placeholder="student@example.com"
+              required
+              value={email}
+              onChange={(e) => setEmail(e.target.value)}
+            />
+          </div>
+          <div className="space-y-2">
+            <Label htmlFor="signup-password">Password</Label>
+            <Input
+              id="signup-password"
+              type="password"
+              required
+              value={password}
+              onChange={(e) => setPassword(e.target.value)}
+            />
+          </div>
+          <Button type="submit" className="w-full">
+            Sign Up
+          </Button>
+          <Button variant="link" className="w-full" onClick={onLoginClick}>
+            Already have an account? Login
+          </Button>
+        </form>
+      </CardContent>
+    </Card>
+  );
+}
+
 export default function LoginPage() {
   const router = useRouter();
   const { toast } = useToast();
@@ -24,6 +113,7 @@ export default function LoginPage() {
   const [studentPassword, setStudentPassword] = useState('');
   const [adminEmail, setAdminEmail] = useState('');
   const [adminPassword, setAdminPassword] = useState('');
+  const [isSigningUp, setIsSigningUp] = useState(false);
 
   const handleStudentLogin = (e: React.FormEvent) => {
     e.preventDefault();
@@ -63,44 +153,55 @@ export default function LoginPage() {
             </TabsTrigger>
           </TabsList>
           <TabsContent value="student">
-            <Card>
-              <CardHeader>
-                <CardTitle className="font-headline text-2xl">
-                  Student Portal
-                </CardTitle>
-                <CardDescription>
-                  Access your issued books and manage your account.
-                </CardDescription>
-              </CardHeader>
-              <CardContent>
-                <form onSubmit={handleStudentLogin} className="space-y-4">
-                  <div className="space-y-2">
-                    <Label htmlFor="student-email">Email</Label>
-                    <Input
-                      id="student-email"
-                      type="email"
-                      placeholder="student@example.com"
-                      required
-                      value={studentEmail}
-                      onChange={(e) => setStudentEmail(e.target.value)}
-                    />
-                  </div>
-                  <div className="space-y-2">
-                    <Label htmlFor="student-password">Password</Label>
-                    <Input
-                      id="student-password"
-                      type="password"
-                      required
-                      value={studentPassword}
-                      onChange={(e) => setStudentPassword(e.target.value)}
-                    />
-                  </div>
-                  <Button type="submit" className="w-full">
-                    Login
-                  </Button>
-                </form>
-              </CardContent>
-            </Card>
+            {isSigningUp ? (
+              <StudentSignUpForm onLoginClick={() => setIsSigningUp(false)} />
+            ) : (
+              <Card>
+                <CardHeader>
+                  <CardTitle className="font-headline text-2xl">
+                    Student Portal
+                  </CardTitle>
+                  <CardDescription>
+                    Access your issued books and manage your account.
+                  </CardDescription>
+                </CardHeader>
+                <CardContent>
+                  <form onSubmit={handleStudentLogin} className="space-y-4">
+                    <div className="space-y-2">
+                      <Label htmlFor="student-email">Email</Label>
+                      <Input
+                        id="student-email"
+                        type="email"
+                        placeholder="student@example.com"
+                        required
+                        value={studentEmail}
+                        onChange={(e) => setStudentEmail(e.target.value)}
+                      />
+                    </div>
+                    <div className="space-y-2">
+                      <Label htmlFor="student-password">Password</Label>
+                      <Input
+                        id="student-password"
+                        type="password"
+                        required
+                        value={studentPassword}
+                        onChange={(e) => setStudentPassword(e.target.value)}
+                      />
+                    </div>
+                    <Button type="submit" className="w-full">
+                      Login
+                    </Button>
+                    <Button
+                      variant="link"
+                      className="w-full"
+                      onClick={() => setIsSigningUp(true)}
+                    >
+                      Don&apos;t have an account? Sign Up
+                    </Button>
+                  </form>
+                </CardContent>
+              </Card>
+            )}
           </TabsContent>
           <TabsContent value="admin">
             <Card>
