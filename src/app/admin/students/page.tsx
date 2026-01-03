@@ -1,3 +1,4 @@
+'use client';
 import { Avatar, AvatarFallback, AvatarImage } from '@/components/ui/avatar';
 import {
   Table,
@@ -7,10 +8,18 @@ import {
   TableHeader,
   TableRow,
 } from '@/components/ui/table';
-import { students } from '@/lib/data';
+import type { Student } from '@/lib/definitions';
 import { PlaceHolderImages } from '@/lib/placeholder-images';
+import { useEffect, useState } from 'react';
 
 export default function AdminStudentsPage() {
+  const [allStudents, setAllStudents] = useState<Student[]>([]);
+
+  useEffect(() => {
+    const storedStudents: Student[] = JSON.parse(localStorage.getItem('students') || '[]');
+    setAllStudents(storedStudents);
+  }, []);
+
   return (
     <div>
       <h1 className="mb-6 text-3xl font-bold font-headline">
@@ -26,7 +35,7 @@ export default function AdminStudentsPage() {
             </TableRow>
           </TableHeader>
           <TableBody>
-            {students.map((student) => {
+            {allStudents.map((student) => {
                const studentAvatar = PlaceHolderImages.find(p => p.id === student.avatar);
                return (
                 <TableRow key={student.id}>

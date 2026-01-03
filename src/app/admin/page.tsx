@@ -2,7 +2,7 @@
 
 import { useState, useEffect } from 'react';
 import Image from 'next/image';
-import { initialBookRequests, books, students } from '@/lib/data';
+import { initialBookRequests, books } from '@/lib/data';
 import { Avatar, AvatarFallback, AvatarImage } from '@/components/ui/avatar';
 import { Button } from '@/components/ui/button';
 import {
@@ -17,9 +17,9 @@ import { PlaceHolderImages } from '@/lib/placeholder-images';
 import { formatDate } from '@/lib/utils';
 import { Check, X } from 'lucide-react';
 import { useToast } from '@/hooks/use-toast';
-import type { BookRequest } from '@/lib/definitions';
+import type { BookRequest, Student } from '@/lib/definitions';
 
-function RequestCard({ request, onUpdateStatus }: { request: BookRequest, onUpdateStatus: (requestId: string, status: 'Approved' | 'Rejected') => void }) {
+function RequestCard({ request, onUpdateStatus, students }: { request: BookRequest, onUpdateStatus: (requestId: string, status: 'Approved' | 'Rejected') => void, students: Student[] }) {
   const student = students.find((s) => s.id === request.studentId);
   const book = books.find((b) => b.id === request.bookId);
   const studentAvatar = PlaceHolderImages.find(p => p.id === student?.avatar);
@@ -92,8 +92,13 @@ function RequestCard({ request, onUpdateStatus }: { request: BookRequest, onUpda
 
 export default function AdminDashboardPage() {
   const [bookRequests, setBookRequests] = useState<BookRequest[]>([]);
+  const [allStudents, setAllStudents] = useState<Student[]>([]);
 
   useEffect(() => {
+    // Load students from localStorage
+    const storedStudents: Student[] = JSON.parse(localStorage.getItem('students') || '[]');
+    setAllStudents(storedStudents);
+
     // On initial load, merge initial mock data into localStorage if it's not already there.
     const storedRequests: BookRequest[] = JSON.parse(localStorage.getItem('bookRequests') || '[]');
     
@@ -134,6 +139,7 @@ export default function AdminDashboardPage() {
               key={request.id} 
               request={request} 
               onUpdateStatus={handleRequestUpdate}
+              students={allStudents}
             />
           ))}
         </div>

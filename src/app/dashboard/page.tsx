@@ -2,7 +2,7 @@
 import { useState, useEffect } from 'react';
 import Image from 'next/image';
 import Link from 'next/link';
-import { books, issuedBooks, students } from '@/lib/data';
+import { books, issuedBooks } from '@/lib/data';
 import { formatDate } from '@/lib/utils';
 import {
   Card,
@@ -74,8 +74,10 @@ export default function StudentDashboardPage() {
 
   useEffect(() => {
     const studentId = localStorage.getItem('loggedInStudentId');
+    const allStudents: Student[] = JSON.parse(localStorage.getItem('students') || '[]');
+
     if (studentId) {
-      const student = students.find(s => s.id === studentId) || null;
+      const student = allStudents.find(s => s.id === studentId) || null;
       setLoggedInStudent(student);
       if (student) {
         setMyIssuedBooks(issuedBooks.filter(b => b.studentId === student.id));

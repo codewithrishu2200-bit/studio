@@ -1,7 +1,6 @@
 'use client';
 
 import { useEffect, useState } from 'react';
-import { students } from '@/lib/data';
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/components/ui/card';
 import { Avatar, AvatarFallback, AvatarImage } from '@/components/ui/avatar';
 import { PlaceHolderImages } from '@/lib/placeholder-images';
@@ -14,8 +13,10 @@ export default function ProfilePage() {
 
   useEffect(() => {
     const loggedInStudentId = localStorage.getItem('loggedInStudentId');
+    const allStudents: Student[] = JSON.parse(localStorage.getItem('students') || '[]');
+
     if (loggedInStudentId) {
-      const foundStudent = students.find((s) => s.id === loggedInStudentId) || null;
+      const foundStudent = allStudents.find((s) => s.id === loggedInStudentId) || null;
       setStudent(foundStudent);
     }
     setIsLoading(false);

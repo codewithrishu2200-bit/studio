@@ -1,6 +1,6 @@
 'use client';
 
-import { useState } from 'react';
+import { useState, useEffect } from 'react';
 import { useRouter } from 'next/navigation';
 import Image from 'next/image';
 import { Building2, User } from 'lucide-react';
@@ -18,7 +18,8 @@ import { Label } from '@/components/ui/label';
 import { Tabs, TabsContent, TabsList, TabsTrigger } from '@/components/ui/tabs';
 import { useToast } from '@/hooks/use-toast';
 import { PlaceHolderImages } from '@/lib/placeholder-images';
-import { students } from '@/lib/data';
+import { students as initialStudents } from '@/lib/data';
+import type { Student } from '@/lib/definitions';
 
 function StudentSignUpForm({
   onLoginClick,
@@ -34,12 +35,35 @@ function StudentSignUpForm({
 
   const handleSignUp = (e: React.FormEvent) => {
     e.preventDefault();
-    // In a real app, you'd create a new user here.
+    
+    const allStudents: Student[] = JSON.parse(localStorage.getItem('students') || '[]');
+
+    if (allStudents.some(s => s.email === email)) {
+        toast({
+            variant: 'destructive',
+            title: 'Account Already Exists',
+            description: 'A student with this email already exists. Please log in.',
+        });
+        return;
+    }
+    
+    const newStudent: Student = {
+        id: `S${Date.now()}`,
+        name,
+        rollNumber,
+        email,
+        avatar: `user-avatar-${(allStudents.length % 3) + 1}`, // Cycle through avatars
+        branch: 'Computer Science', // Default branch for new signups
+    };
+    
+    const updatedStudents = [...allStudents, newStudent];
+    localStorage.setItem('students', JSON.stringify(updatedStudents));
+    localStorage.setItem('loggedInStudentId', newStudent.id);
+
     toast({
       title: 'Sign Up Successful',
       description: 'Redirecting to your dashboard...',
     });
-    // For prototype, just redirect. A real implementation would handle user creation and session.
     router.push('/dashboard');
   };
 
@@ -120,9 +144,18 @@ export default function LoginPage() {
   const [isSigningUp, setIsSigningUp] = useState(false);
   const heroImage = PlaceHolderImages.find(p => p.id === 'library-hero');
 
+  useEffect(() => {
+    // On first load, check if students are in localStorage. If not, add the initial ones.
+    const storedStudents = localStorage.getItem('students');
+    if (!storedStudents) {
+      localStorage.setItem('students', JSON.stringify(initialStudents));
+    }
+  }, []);
+
   const handleStudentLogin = (e: React.FormEvent) => {
     e.preventDefault();
-    const student = students.find(s => s.email === studentEmail);
+    const allStudents: Student[] = JSON.parse(localStorage.getItem('students') || '[]');
+    const student = allStudents.find(s => s.email === studentEmail);
 
     if (student) {
       // In a real app, you'd validate credentials here.
@@ -137,7 +170,7 @@ export default function LoginPage() {
         toast({
             variant: 'destructive',
             title: 'Login Failed',
-            description: 'No student found with that email.',
+            description: 'No student found with that email. Please sign up.',
         });
     }
   };
