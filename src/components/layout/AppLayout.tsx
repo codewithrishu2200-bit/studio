@@ -1,6 +1,6 @@
 'use client';
 
-import React from 'react';
+import React, { useEffect, useState } from 'react';
 import {
   SidebarProvider,
   Sidebar,
@@ -14,11 +14,17 @@ interface AppLayoutProps {
 }
 
 export function AppLayout({ sidebar, children }: AppLayoutProps) {
+  const [isClient, setIsClient] = useState(false);
+
+  useEffect(() => {
+    setIsClient(true);
+  }, []);
+
   return (
     <SidebarProvider>
       {sidebar}
       <SidebarInset>
-        <Header />
+        {isClient && <Header />}
         <main className="flex-1 p-4 md:p-6 lg:p-8">{children}</main>
       </SidebarInset>
     </SidebarProvider>
