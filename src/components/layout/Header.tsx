@@ -43,6 +43,7 @@ function BreadcrumbNav() {
     books: 'Books',
     students: 'Students',
     issued: 'Issued Books',
+    profile: 'Profile',
   };
 
   return (
@@ -98,6 +99,8 @@ function ThemeSwitcher() {
 
 export default function Header() {
   const userAvatar = PlaceHolderImages.find(p => p.id === 'user-avatar-1');
+  const pathname = usePathname();
+  const isStudentDashboard = pathname.startsWith('/dashboard');
 
   return (
     <header className="sticky top-0 z-10 flex h-14 items-center gap-4 border-b bg-background/80 px-4 backdrop-blur-sm sm:h-16 sm:px-6">
@@ -121,10 +124,14 @@ export default function Header() {
           <DropdownMenuContent className="w-56" align="end">
             <DropdownMenuLabel>My Account</DropdownMenuLabel>
             <DropdownMenuSeparator />
-            <DropdownMenuItem>
-              <User className="mr-2 h-4 w-4" />
-              <span>Profile</span>
-            </DropdownMenuItem>
+            {isStudentDashboard && (
+              <Link href="/dashboard/profile">
+                <DropdownMenuItem>
+                  <User className="mr-2 h-4 w-4" />
+                  <span>Profile</span>
+                </DropdownMenuItem>
+              </Link>
+            )}
             <DropdownMenuSeparator />
             <Link href="/">
               <DropdownMenuItem>
