@@ -4,7 +4,7 @@ import { students } from '@/lib/data';
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/components/ui/card';
 import { Avatar, AvatarFallback, AvatarImage } from '@/components/ui/avatar';
 import { PlaceHolderImages } from '@/lib/placeholder-images';
-import { Mail, Phone, User } from 'lucide-react';
+import { Mail, User, BadgeInfo } from 'lucide-react';
 
 export default function ProfilePage() {
   // Assuming a logged-in student with id 'S001' for demonstration.
@@ -35,12 +35,12 @@ export default function ProfilePage() {
                     <span className="text-foreground">{student.name}</span>
                 </div>
                 <div className="flex items-center gap-3">
-                    <Mail className="w-5 h-5 text-muted-foreground" />
-                    <span className="text-foreground">{student.email}</span>
+                    <BadgeInfo className="w-5 h-5 text-muted-foreground" />
+                    <span className="text-foreground">{student.rollNumber}</span>
                 </div>
                 <div className="flex items-center gap-3">
-                    <Phone className="w-5 h-5 text-muted-foreground" />
-                    <span className="text-muted-foreground italic">(Contact number not available)</span>
+                    <Mail className="w-5 h-5 text-muted-foreground" />
+                    <span className="text-foreground">{student.email}</span>
                 </div>
             </div>
         </CardContent>
