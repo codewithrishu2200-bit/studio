@@ -40,16 +40,16 @@ export default function ProfilePage() {
         <CardHeader className="flex flex-col items-center text-center">
             <Avatar className="h-24 w-24 mb-4">
                 {studentAvatar && <AvatarImage src={studentAvatar.imageUrl} alt={student.name} data-ai-hint={studentAvatar.imageHint} />}
-                <AvatarFallback>{student.name.charAt(0)}</AvatarFallback>
+                <AvatarFallback>{student.name.charAt(0).toUpperCase()}</AvatarFallback>
             </Avatar>
-            <CardTitle className="text-2xl font-headline">{student.name}</CardTitle>
+            <CardTitle className="text-2xl font-headline">{student.name.toUpperCase()}</CardTitle>
             <CardDescription>{student.rollNumber}</CardDescription>
         </CardHeader>
         <CardContent>
             <div className="space-y-4 text-sm">
                 <div className="flex items-center gap-3">
                     <User className="w-5 h-5 text-muted-foreground" />
-                    <span className="text-foreground">{student.name}</span>
+                    <span className="text-foreground">{student.name.toUpperCase()}</span>
                 </div>
                 <div className="flex items-center gap-3">
                     <BadgeInfo className="w-5 h-5 text-muted-foreground" />
