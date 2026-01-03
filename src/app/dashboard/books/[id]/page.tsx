@@ -10,9 +10,11 @@ import { Separator } from '@/components/ui/separator';
 import { ArrowLeft, Bookmark, Layers, UserCircle } from 'lucide-react';
 import Link from 'next/link';
 import { useToast } from '@/hooks/use-toast';
+import { use } from 'react';
 
-export default function BookDetailPage({ params }: { params: { id: string } }) {
+export default function BookDetailPage({ params: paramsPromise }: { params: Promise<{ id: string }> }) {
   const { toast } = useToast();
+  const params = use(paramsPromise);
   const book = books.find((b) => b.id === params.id);
 
   if (!book) {
