@@ -717,6 +717,506 @@ export const books: Book[] = [
     branch: 'Computer Science',
     description: 'A classic textbook on compiler construction.',
     coverImage: 'book-71'
+  },
+  {
+    id: 'B072',
+    title: 'Computer Networks: A Top-Down Approach',
+    author: 'James F. Kurose, Keith W. Ross',
+    shelfNumber: 'A6-03',
+    isAvailable: true,
+    branch: 'Computer Science',
+    description: 'A top-down approach to computer networking, focusing on the Internet and a modern treatment of networking principles.',
+    coverImage: 'book-72'
+  },
+  {
+    id: 'B073',
+    title: 'Modern Operating Systems',
+    author: 'Andrew S. Tanenbaum',
+    shelfNumber: 'A6-04',
+    isAvailable: false,
+    branch: 'Computer Science',
+    description: 'A comprehensive and up-to-date introduction to the principles of modern operating systems.',
+    coverImage: 'book-73'
+  },
+  {
+    id: 'B074',
+    title: 'Database System Concepts',
+    author: 'Abraham Silberschatz, Henry F. Korth, S. Sudarshan',
+    shelfNumber: 'A7-01',
+    isAvailable: true,
+    branch: 'Computer Science',
+    description: 'A classic text on database systems, providing a solid theoretical foundation and practical concepts.',
+    coverImage: 'book-74'
+  },
+  {
+    id: 'B075',
+    title: 'Artificial Intelligence: A Modern Approach',
+    author: 'Stuart Russell, Peter Norvig',
+    shelfNumber: 'A7-02',
+    isAvailable: true,
+    branch: 'Computer Science',
+    description: 'The most comprehensive, up-to-date introduction to the theory and practice of artificial intelligence.',
+    coverImage: 'book-75'
+  },
+  {
+    id: 'B076',
+    title: 'Manufacturing Engineering and Technology',
+    author: 'Serope Kalpakjian, Steven Schmid',
+    shelfNumber: 'C3-12',
+    isAvailable: true,
+    branch: 'Mechanical',
+    description: 'A comprehensive text on the subject of manufacturing engineering.',
+    coverImage: 'book-76'
+  },
+  {
+    id: 'B077',
+    title: 'Fundamentals of Machine Component Design',
+    author: 'Robert C. Juvinall, Kurt M. Marshek',
+    shelfNumber: 'C4-01',
+    isAvailable: true,
+    branch: 'Mechanical',
+    description: 'Provides a thorough introduction to the concepts and methods of machine component design.',
+    coverImage: 'book-77'
+  },
+  {
+    id: 'B078',
+    title: 'Signals and Systems',
+    author: 'Alan V. Oppenheim, Alan S. Willsky',
+    shelfNumber: 'E3-01',
+    isAvailable: true,
+    branch: 'Electrical',
+    description: 'A classic text on signals and systems, covering continuous-time and discrete-time concepts.',
+    coverImage: 'book-78'
+  },
+  {
+    id: 'B079',
+    title: 'Analog Integrated Circuit Design',
+    author: 'Tony Chan Carusone, David A. Johns, Kenneth W. Martin',
+    shelfNumber: 'D3-01',
+    isAvailable: true,
+    branch: 'Electronics',
+    description: 'A modern and intuitive treatment of the analysis and design of analog integrated circuits.',
+    coverImage: 'book-79'
+  },
+  {
+    id: 'B080',
+    title: 'Transportation Engineering: An Introduction',
+    author: 'C. Jotin Khisty, B. Kent Lall',
+    shelfNumber: 'F3-01',
+    isAvailable: true,
+    branch: 'Civil',
+    description: 'A comprehensive introduction to the field of transportation engineering.',
+    coverImage: 'book-80'
+  },
+  {
+    id: 'B081',
+    title: 'Water Resources Engineering',
+    author: 'Larry W. Mays',
+    shelfNumber: 'F3-02',
+    isAvailable: true,
+    branch: 'Civil',
+    description: 'Covers the fundamental principles of water resources engineering.',
+    coverImage: 'book-81'
+  },
+  {
+    id: 'B082',
+    title: 'The Selfish Gene',
+    author: 'Richard Dawkins',
+    shelfNumber: 'G7-01',
+    isAvailable: true,
+    branch: 'General',
+    description: 'A classic work on evolutionary biology, arguing for a gene-centered view of evolution.',
+    coverImage: 'book-82'
+  },
+  {
+    id: 'B083',
+    title: 'The Black Swan: The Impact of the Highly Improbable',
+    author: 'Nassim Nicholas Taleb',
+    shelfNumber: 'G7-02',
+    isAvailable: true,
+    branch: 'General',
+    description: 'A book that focuses on the extreme impact of rare and unpredictable outlier events.',
+    coverImage: 'book-83'
+  },
+  {
+    id: 'B084',
+    title: 'Atomic Habits',
+    author: 'James Clear',
+    shelfNumber: 'G8-01',
+    isAvailable: true,
+    branch: 'General',
+    description: 'An easy and proven way to build good habits and break bad ones.',
+    coverImage: 'book-84'
+  },
+  {
+    id: 'B085',
+    title: 'Deep Learning',
+    author: 'Ian Goodfellow, Yoshua Bengio, Aaron Courville',
+    shelfNumber: 'A8-01',
+    isAvailable: true,
+    branch: 'Computer Science',
+    description: 'An introduction to a broad range of topics in deep learning, covering mathematical and conceptual background.',
+    coverImage: 'book-85'
+  },
+  {
+    id: 'B086',
+    title: 'The Soul of A New Machine',
+    author: 'Tracy Kidder',
+    shelfNumber: 'G8-02',
+    isAvailable: true,
+    branch: 'General',
+    description: 'A Pulitzer Prize-winning book that chronicles the journey of a team of computer engineers building a new minicomputer.',
+    coverImage: 'book-86'
+  },
+  {
+    id: 'B087',
+    title: 'Where the Crawdads Sing',
+    author: 'Delia Owens',
+    shelfNumber: 'G9-01',
+    isAvailable: true,
+    branch: 'General',
+    description: 'A heart-wrenching coming-of-age story and a surprising tale of possible murder.',
+    coverImage: 'book-87'
+  },
+  {
+    id: 'B088',
+    title: 'Educated: A Memoir',
+    author: 'Tara Westover',
+    shelfNumber: 'G9-02',
+    isAvailable: true,
+    branch: 'General',
+    description: 'An unforgettable memoir about a young girl who, kept out of school, leaves her survivalist family and goes on to earn a PhD from Cambridge University.',
+    coverImage: 'book-88'
+  },
+  {
+    id: 'B089',
+    title: 'The DevOps Handbook',
+    author: 'Gene Kim, Jez Humble, Patrick Debois, John Willis',
+    shelfNumber: 'A8-02',
+    isAvailable: true,
+    branch: 'Computer Science',
+    description: 'How to Create World-Class Agility, Reliability, and Security in Technology Organizations.',
+    coverImage: 'book-89'
+  },
+  {
+    id: 'B090',
+    title: 'Site Reliability Engineering',
+    author: 'Niall Richard Murphy, Betsy Beyer, Chris Jones, Jennifer Petoff',
+    shelfNumber: 'A8-03',
+    isAvailable: true,
+    branch: 'Computer Science',
+    description: 'How Google Runs Production Systems.',
+    coverImage: 'book-90'
+  },
+  {
+    id: 'B091',
+    title: 'Fundamentals of HVACR',
+    author: 'Carter Stanfield, David Skaves',
+    shelfNumber: 'C4-02',
+    isAvailable: true,
+    branch: 'Mechanical',
+    description: 'A comprehensive guide to heating, ventilation, air conditioning, and refrigeration.',
+    coverImage: 'book-91'
+  },
+  {
+    id: 'B092',
+    title: 'Introduction to Robotics: Mechanics and Control',
+    author: 'John J. Craig',
+    shelfNumber: 'C4-03',
+    isAvailable: true,
+    branch: 'Mechanical',
+    description: 'A classic textbook on robotics, covering mechanics, dynamics, and control.',
+    coverImage: 'book-92'
+  },
+  {
+    id: 'B093',
+    title: 'CMOS VLSI Design: A Circuits and Systems Perspective',
+    author: 'Neil H.E. Weste, David Money Harris',
+    shelfNumber: 'D3-02',
+    isAvailable: true,
+    branch: 'Electronics',
+    description: 'A comprehensive book on CMOS VLSI design, from circuits to systems.',
+    coverImage: 'book-93'
+  },
+  {
+    id: 'B094',
+    title: 'Computer Architecture: A Quantitative Approach',
+    author: 'John L. Hennessy, David A. Patterson',
+    shelfNumber: 'A9-01',
+    isAvailable: true,
+    branch: 'Computer Science',
+    description: 'A classic text on computer architecture, focusing on a quantitative approach.',
+    coverImage: 'book-94'
+  },
+  {
+    id: 'B095',
+    title: 'The Great Gatsby',
+    author: 'F. Scott Fitzgerald',
+    shelfNumber: 'G10-01',
+    isAvailable: true,
+    branch: 'General',
+    description: 'A classic novel of the Jazz Age, exploring themes of wealth, class, and the American Dream.',
+    coverImage: 'book-95'
+  },
+  {
+    id: 'B096',
+    title: '1984',
+    author: 'George Orwell',
+    shelfNumber: 'G10-02',
+    isAvailable: true,
+    branch: 'General',
+    description: 'A dystopian novel set in a totalitarian society under constant surveillance.',
+    coverImage: 'book-96'
+  },
+  {
+    id: 'B097',
+    title: 'To Kill a Mockingbird',
+    author: 'Harper Lee',
+    shelfNumber: 'G10-03',
+    isAvailable: true,
+    branch: 'General',
+    description: 'A powerful story of racial injustice and the loss of innocence in the American South.',
+    coverImage: 'book-97'
+  },
+  {
+    id: 'B098',
+    title: 'Pride and Prejudice',
+    author: 'Jane Austen',
+    shelfNumber: 'G11-01',
+    isAvailable: true,
+    branch: 'General',
+    description: 'A classic romance novel that satirizes the social conventions of 19th-century England.',
+    coverImage: 'book-98'
+  },
+  {
+    id: 'B099',
+    title: 'The Catcher in the Rye',
+    author: 'J.D. Salinger',
+    shelfNumber: 'G11-02',
+    isAvailable: true,
+    branch: 'General',
+    description: 'A controversial novel about teenage angst and alienation.',
+    coverImage: 'book-99'
+  },
+  {
+    id: 'B100',
+    title: 'The Hobbit',
+    author: 'J.R.R. Tolkien',
+    shelfNumber: 'G11-03',
+    isAvailable: true,
+    branch: 'General',
+    description: 'A fantasy novel about the adventures of hobbit Bilbo Baggins.',
+    coverImage: 'book-100'
+  },
+  {
+    id: 'B101',
+    title: 'The Lord of the Rings',
+    author: 'J.R.R. Tolkien',
+    shelfNumber: 'G12-01',
+    isAvailable: true,
+    branch: 'General',
+    description: 'An epic high-fantasy novel, the sequel to The Hobbit.',
+    coverImage: 'book-101'
+  },
+  {
+    id: 'B102',
+    title: 'Harry Potter and the Sorcerer\'s Stone',
+    author: 'J.K. Rowling',
+    shelfNumber: 'G12-02',
+    isAvailable: true,
+    branch: 'General',
+    description: 'The first novel in the Harry Potter series, introducing the magical world of Hogwarts.',
+    coverImage: 'book-102'
+  },
+  {
+    id: 'B103',
+    title: 'The Chronicles of Narnia',
+    author: 'C.S. Lewis',
+    shelfNumber: 'G12-03',
+    isAvailable: true,
+    branch: 'General',
+    description: 'A series of seven high-fantasy novels for children.',
+    coverImage: 'book-103'
+  },
+  {
+    id: 'B104',
+    title: 'Geotechnical Engineering: Principles and Practices',
+    author: 'Donald P. Coduto',
+    shelfNumber: 'F4-01',
+    isAvailable: true,
+    branch: 'Civil',
+    description: 'A comprehensive guide to geotechnical engineering principles and practices.',
+    coverImage: 'book-104'
+  },
+  {
+    id: 'B105',
+    title: 'Design of Reinforced Concrete',
+    author: 'Jack C. McCormac, Russell H. Brown',
+    shelfNumber: 'F4-02',
+    isAvailable: true,
+    branch: 'Civil',
+    description: 'A classic text on reinforced concrete design.',
+    coverImage: 'book-105'
+  },
+  {
+    id: 'B106',
+    title: 'Introduction to Environmental Engineering',
+    author: 'Mackenzie L. Davis, David A. Cornwell',
+    shelfNumber: 'F5-01',
+    isAvailable: true,
+    branch: 'Civil',
+    description: 'A comprehensive introduction to environmental engineering.',
+    coverImage: 'book-106'
+  },
+  {
+    id: 'B107',
+    title: 'Digital Communications',
+    author: 'John G. Proakis, Masoud Salehi',
+    shelfNumber: 'D4-01',
+    isAvailable: true,
+    branch: 'Electronics',
+    description: 'A classic text on digital communications, covering theory and practice.',
+    coverImage: 'book-107'
+  },
+  {
+    id: 'B108',
+    title: 'Antenna Theory: Analysis and Design',
+    author: 'Constantine A. Balanis',
+    shelfNumber: 'D4-02',
+    isAvailable: true,
+    branch: 'Electronics',
+    description: 'A comprehensive book on antenna theory, analysis, and design.',
+    coverImage: 'book-108'
+  },
+  {
+    id: 'B109',
+    title: 'Power System Analysis and Design',
+    author: 'J. Duncan Glover, Thomas Overbye, Mulukutla S. Sarma',
+    shelfNumber: 'E4-01',
+    isAvailable: true,
+    branch: 'Electrical',
+    description: 'A comprehensive book on power system analysis and design.',
+    coverImage: 'book-109'
+  },
+  {
+    id: 'B110',
+    title: 'Electric Power Systems',
+    author: 'B. M. Weedy, B. J. Cory, N. Jenkins, J. B. Ekanayake, G. Strbac',
+    shelfNumber: 'E4-02',
+    isAvailable: true,
+    branch: 'Electrical',
+    description: 'A classic text on electric power systems.',
+    coverImage: 'book-110'
+  },
+  {
+    id: 'B111',
+    title: 'The Hitchhiker\'s Guide to the Galaxy',
+    author: 'Douglas Adams',
+    shelfNumber: 'G13-01',
+    isAvailable: true,
+    branch: 'General',
+    description: 'A comedic science fiction series created by Douglas Adams.',
+    coverImage: 'book-111'
+  },
+  {
+    id: 'B112',
+    title: 'Dune',
+    author: 'Frank Herbert',
+    shelfNumber: 'G13-02',
+    isAvailable: true,
+    branch: 'General',
+    description: 'A science fiction novel set in the distant future amidst a feudal interstellar society.',
+    coverImage: 'book-112'
+  },
+  {
+    id: 'B113',
+    title: 'Fahrenheit 451',
+    author: 'Ray Bradbury',
+    shelfNumber: 'G13-03',
+    isAvailable: true,
+    branch: 'General',
+    description: 'A dystopian novel about a future American society where books are outlawed and "firemen" burn any that are found.',
+    coverImage: 'book-113'
+  },
+  {
+    id: 'B114',
+    title: 'Brave New World',
+    author: 'Aldous Huxley',
+    shelfNumber: 'G14-01',
+    isAvailable: true,
+    branch: 'General',
+    description: 'A dystopian novel which anticipates developments in reproductive technology, sleep-learning, psychological manipulation, and classical conditioning.',
+    coverImage: 'book-114'
+  },
+  {
+    id: 'B115',
+    title: 'The Alchemist',
+    author: 'Paulo Coelho',
+    shelfNumber: 'G14-02',
+    isAvailable: true,
+    branch: 'General',
+    description: 'A novel that tells the mystical story of Santiago, an Andalusian shepherd boy who yearns to travel in search of a worldly treasure.',
+    coverImage: 'book-115'
+  },
+  {
+    id: 'B116',
+    title: 'Moby-Dick',
+    author: 'Herman Melville',
+    shelfNumber: 'G14-03',
+    isAvailable: true,
+    branch: 'General',
+    description: 'The narrative of the sailor Ishmael\'s quest to revenge himself on Moby Dick, a giant white sperm whale that on a previous voyage bit off Captain Ahab\'s leg at the knee.',
+    coverImage: 'book-116'
+  },
+  {
+    id: 'B117',
+    title: 'War and Peace',
+    author: 'Leo Tolstoy',
+    shelfNumber: 'G15-01',
+    isAvailable: true,
+    branch: 'General',
+    description: 'A novel that chronicles the history of the French invasion of Russia and the impact of the Napoleonic era on Tsarist society through the stories of five Russian aristocratic families.',
+    coverImage: 'book-117'
+  },
+  {
+    id: 'B118',
+    title: 'The Adventures of Huckleberry Finn',
+    author: 'Mark Twain',
+    shelfNumber: 'G15-02',
+    isAvailable: true,
+    branch: 'General',
+    description: 'A novel noted for its colorful description of people and places along the Mississippi River.',
+    coverImage: 'book-118'
+  },
+  {
+    id: 'B119',
+    title: 'Alice\'s Adventures in Wonderland',
+    author: 'Lewis Carroll',
+    shelfNumber: 'G15-03',
+    isAvailable: true,
+    branch: 'General',
+    description: 'A story about a young girl named Alice who falls through a rabbit hole into a fantasy world populated by peculiar, anthropomorphic creatures.',
+    coverImage: 'book-119'
+  },
+  {
+    id: 'B120',
+    title: 'Don Quixote',
+    author: 'Miguel de Cervantes',
+    shelfNumber: 'G16-01',
+    isAvailable: true,
+    branch: 'General',
+    description: 'The story follows the adventures of a nobleman named Alonso Quixano who reads so many chivalric romances that he loses his sanity and decides to become a knight-errant.',
+    coverImage: 'book-120'
+  },
+  {
+    id: 'B121',
+    title: 'One Hundred Years of Solitude',
+    author: 'Gabriel García Márquez',
+    shelfNumber: 'G16-02',
+    isAvailable: true,
+    branch: 'General',
+    description: 'The multi-generational story of the Buendía family, whose patriarch, José Arcadio Buendía, founded the town of Macondo.',
+    coverImage: 'book-121'
   }
 ];
 
