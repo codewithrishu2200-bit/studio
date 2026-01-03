@@ -4,7 +4,7 @@ import { addDays, subDays } from 'date-fns';
 export const students: Student[] = [
   { id: 'S001', name: 'adarsh', rollNumber: '25CSE420', email: 'adarsh1122@gmail.com', avatar: 'user-avatar-1', branch: 'Computer Science' },
   { id: 'S002', name: 'jay', rollNumber: '25EC444', email: 'jay2233@gmail.com', avatar: 'user-avatar-2', branch: 'Electronics' },
-  { id: 'S003', name: 'Charlie Brown', rollNumber: 'EE303', email: 'charlie@example.com', avatar: 'user-avatar-3', branch: 'Electrical' },
+  { id: 'S003', name: 'rishu', rollNumber: 'IT404', email: 'rishubest2233@gmail.com', avatar: 'user-avatar-3', branch: 'Computer Science' },
 ];
 
 export const books: Book[] = [
