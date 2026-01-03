@@ -1,4 +1,5 @@
 'use client';
+import { useState, useEffect } from 'react';
 import Image from 'next/image';
 import Link from 'next/link';
 import { books, issuedBooks, students } from '@/lib/data';
@@ -16,6 +17,8 @@ import { Badge } from '@/components/ui/badge';
 import { PlaceHolderImages } from '@/lib/placeholder-images';
 import { differenceInDays } from 'date-fns';
 import { Bell, Book, Calendar, Clock } from 'lucide-react';
+import type { Student, IssuedBook } from '@/lib/definitions';
+
 
 function IssuedBookCard({ record }: { record: (typeof issuedBooks)[0] }) {
   const book = books.find((b) => b.id === record.bookId);
@@ -66,10 +69,20 @@ function IssuedBookCard({ record }: { record: (typeof issuedBooks)[0] }) {
 }
 
 export default function StudentDashboardPage() {
-  // Assuming a logged-in student with id 'S001' to ensure profile consistency.
-  const loggedInStudentId = 'S001';
-  const loggedInStudent = students.find(s => s.id === loggedInStudentId);
-  const myIssuedBooks = issuedBooks.filter((b) => b.studentId === loggedInStudentId);
+  const [loggedInStudent, setLoggedInStudent] = useState<Student | null>(null);
+  const [myIssuedBooks, setMyIssuedBooks] = useState<IssuedBook[]>([]);
+
+  useEffect(() => {
+    const studentId = localStorage.getItem('loggedInStudentId');
+    if (studentId) {
+      const student = students.find(s => s.id === studentId) || null;
+      setLoggedInStudent(student);
+      if (student) {
+        setMyIssuedBooks(issuedBooks.filter(b => b.studentId === student.id));
+      }
+    }
+  }, []);
+
   const recommendedBooks = loggedInStudent 
     ? books.filter(b => b.branch === loggedInStudent.branch && b.isAvailable)
     : [];

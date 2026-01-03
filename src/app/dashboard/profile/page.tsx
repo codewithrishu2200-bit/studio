@@ -1,19 +1,26 @@
 'use client';
 
+import { useEffect, useState } from 'react';
 import { students } from '@/lib/data';
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/components/ui/card';
 import { Avatar, AvatarFallback, AvatarImage } from '@/components/ui/avatar';
 import { PlaceHolderImages } from '@/lib/placeholder-images';
 import { Mail, User, BadgeInfo } from 'lucide-react';
+import type { Student } from '@/lib/definitions';
 
 export default function ProfilePage() {
-  // Assuming a logged-in student with id 'S001' for demonstration.
-  // In a real app, you would get the logged-in user's ID.
-  const student = students.find((s) => s.id === 'S001');
+  const [student, setStudent] = useState<Student | null>(null);
+
+  useEffect(() => {
+    const loggedInStudentId = localStorage.getItem('loggedInStudentId');
+    const foundStudent = students.find((s) => s.id === loggedInStudentId) || null;
+    setStudent(foundStudent);
+  }, []);
+
   const studentAvatar = PlaceHolderImages.find(p => p.id === student?.avatar);
 
   if (!student) {
-    return <div>Student not found.</div>;
+    return <div>Loading profile...</div>;
   }
 
   return (

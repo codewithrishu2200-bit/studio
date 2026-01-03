@@ -3,8 +3,7 @@
 import { useState } from 'react';
 import { useRouter } from 'next/navigation';
 import Image from 'next/image';
-import Link from 'next/link';
-import { Book, Building2, User } from 'lucide-react';
+import { Building2, User } from 'lucide-react';
 import Logo from '@/components/Logo';
 import { Button } from '@/components/ui/button';
 import {
@@ -19,6 +18,7 @@ import { Label } from '@/components/ui/label';
 import { Tabs, TabsContent, TabsList, TabsTrigger } from '@/components/ui/tabs';
 import { useToast } from '@/hooks/use-toast';
 import { PlaceHolderImages } from '@/lib/placeholder-images';
+import { students } from '@/lib/data';
 
 function StudentSignUpForm({
   onLoginClick,
@@ -39,6 +39,7 @@ function StudentSignUpForm({
       title: 'Sign Up Successful',
       description: 'Redirecting to your dashboard...',
     });
+    // For prototype, just redirect. A real implementation would handle user creation and session.
     router.push('/dashboard');
   };
 
@@ -121,12 +122,24 @@ export default function LoginPage() {
 
   const handleStudentLogin = (e: React.FormEvent) => {
     e.preventDefault();
-    // In a real app, you'd validate credentials here.
-    toast({
-      title: 'Login Successful',
-      description: 'Redirecting to your dashboard...',
-    });
-    router.push('/dashboard');
+    const student = students.find(s => s.email === studentEmail);
+
+    if (student) {
+      // In a real app, you'd validate credentials here.
+      // For this prototype, we'll just find the student by email.
+      localStorage.setItem('loggedInStudentId', student.id);
+      toast({
+        title: 'Login Successful',
+        description: `Welcome ${student.name}! Redirecting to your dashboard...`,
+      });
+      router.push('/dashboard');
+    } else {
+        toast({
+            variant: 'destructive',
+            title: 'Login Failed',
+            description: 'No student found with that email.',
+        });
+    }
   };
 
   const handleAdminLogin = (e: React.FormEvent) => {
@@ -153,9 +166,8 @@ export default function LoginPage() {
           <Image
             src={heroImage.imageUrl}
             alt="A beautiful library"
-            layout="fill"
-            objectFit="cover"
-            className="opacity-90"
+            fill
+            className="object-cover opacity-90"
             data-ai-hint={heroImage.imageHint}
           />
         )}
