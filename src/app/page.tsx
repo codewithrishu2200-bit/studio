@@ -206,7 +206,7 @@ export default function LoginPage() {
           />
         )}
         <div className="relative z-10 flex h-full flex-col justify-between bg-gradient-to-t from-black/80 via-black/30 to-transparent p-10">
-          <Logo />
+          <Logo className="text-white" />
           <div className="text-white max-w-xl animate-slide-in-from-left">
             <h2 className="text-5xl font-bold font-headline leading-tight animate-hero-glow">
               Unlock Worlds of Knowledge.
@@ -220,7 +220,7 @@ export default function LoginPage() {
       <div className="flex items-center justify-center py-12 px-4 sm:px-6 lg:px-8 xl:col-span-2">
         <main className="w-full max-w-md space-y-6">
            <div className="lg:hidden mb-8 animate-fade-in">
-            <Logo />
+             <Logo isCentered />
            </div>
           <div className="animate-fade-in animate-delay-300">
             <Tabs defaultValue="student" className="w-full">
