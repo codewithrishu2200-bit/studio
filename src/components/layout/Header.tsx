@@ -74,29 +74,6 @@ function BreadcrumbNav() {
   );
 }
 
-// A placeholder for theme switching, assuming next-themes is or will be used.
-function ThemeSwitcher() {
-  // This hook will not work without a ThemeProvider. 
-  // We'll mock its behavior for now.
-  // const { setTheme, theme } = useTheme();
-  const [currentTheme, setCurrentTheme] = React.useState('light');
-
-  const toggleTheme = () => {
-    setCurrentTheme(currentTheme === 'light' ? 'dark' : 'light');
-  };
-
-  return (
-    <Button variant="outline" size="icon" onClick={toggleTheme}>
-      {currentTheme === 'light' ? (
-        <Sun className="h-[1.2rem] w-[1.2rem]" />
-      ) : (
-        <Moon className="h-[1.2rem] w-[1.2rem]" />
-      )}
-      <span className="sr-only">Toggle theme</span>
-    </Button>
-  );
-}
-
 export default function Header() {
   const userAvatar = PlaceHolderImages.find(p => p.id === 'user-avatar-1');
   const pathname = usePathname();
@@ -109,7 +86,6 @@ export default function Header() {
         <BreadcrumbNav />
       </div>
       <div className="flex items-center gap-4">
-        {/* <ThemeSwitcher /> */}
         <DropdownMenu>
           <DropdownMenuTrigger asChild>
             <Button variant="ghost" className="relative h-9 w-9 rounded-full">
